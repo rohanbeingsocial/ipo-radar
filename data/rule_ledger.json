@@ -9011,7 +9011,8 @@
    "retail": 2.53,
    "qib_bar": 35.78,
    "retail_bar": 9.29,
-   "ret_6m_from_listing": 32.6
+   "ret_6m_from_listing": 32.6,
+   "ret_12m_from_listing": 13.1
   },
   {
    "cg_ipo_id": "2454",
@@ -10304,12 +10305,12 @@
    "rest_win_rate": 0.44
   },
   "ret_12m_from_listing": {
-   "n_rule": 85,
+   "n_rule": 86,
    "n_rest": 524,
    "rule_median": 3.3,
    "rest_median": -12.2,
    "edge_pp": 15.5,
-   "rule_win_rate": 0.55,
+   "rule_win_rate": 0.56,
    "rest_win_rate": 0.42
   }
  },

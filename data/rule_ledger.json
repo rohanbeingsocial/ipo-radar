@@ -10292,6 +10292,17 @@
    "retail": 2.44,
    "qib_bar": 35.71,
    "retail_bar": 12.65
+  },
+  {
+   "cg_ipo_id": "3136",
+   "company": "Matangi Rubber Ltd.",
+   "opened": "2026-12-01",
+   "recorded_at": "2026-12-01T14:37:06.187872+00:00",
+   "rule_says": "no",
+   "qib": 10.52,
+   "retail": 8.47,
+   "qib_bar": 31.37,
+   "retail_bar": 11.82
   }
  ],
  "scoreboard": {

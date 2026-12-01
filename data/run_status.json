@@ -1,7 +1,5 @@
 {
- "run_at": "2026-11-30T20:01:56",
- "finished_at": "2026-11-30T20:06:57",
- "warnings": [
-  "3 IPOs from the last 60 days have no RHP report and none was added"
- ]
+ "run_at": "2026-12-01T20:01:16",
+ "finished_at": "2026-12-01T20:07:04",
+ "warnings": []
 }

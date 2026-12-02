@@ -9024,7 +9024,8 @@
    "retail": 0.91,
    "qib_bar": 36.52,
    "retail_bar": 9.29,
-   "ret_6m_from_listing": 143.2
+   "ret_6m_from_listing": 143.2,
+   "ret_12m_from_listing": 182.6
   },
   {
    "cg_ipo_id": "2289",
@@ -10303,6 +10304,28 @@
    "retail": 8.47,
    "qib_bar": 31.37,
    "retail_bar": 11.82
+  },
+  {
+   "cg_ipo_id": "3186",
+   "company": "Swara Baby Products Ltd.",
+   "opened": "2026-12-02",
+   "recorded_at": "2026-12-02T14:37:10.012386+00:00",
+   "rule_says": "no",
+   "qib": 0.44,
+   "retail": 0.1,
+   "qib_bar": 24.98,
+   "retail_bar": 11.82
+  },
+  {
+   "cg_ipo_id": "2972",
+   "company": "Monomark Engineering (India) Ltd.",
+   "opened": "2026-12-02",
+   "recorded_at": "2026-12-02T14:37:10.014015+00:00",
+   "rule_says": "no",
+   "qib": 0.77,
+   "retail": 10.18,
+   "qib_bar": 24.98,
+   "retail_bar": 11.82
   }
  ],
  "scoreboard": {
@@ -10317,10 +10340,10 @@
   },
   "ret_12m_from_listing": {
    "n_rule": 86,
-   "n_rest": 524,
+   "n_rest": 525,
    "rule_median": 3.3,
-   "rest_median": -12.2,
-   "edge_pp": 15.5,
+   "rest_median": -12.0,
+   "edge_pp": 15.3,
    "rule_win_rate": 0.56,
    "rest_win_rate": 0.42
   }

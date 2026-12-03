@@ -10326,6 +10326,17 @@
    "retail": 10.18,
    "qib_bar": 24.98,
    "retail_bar": 11.82
+  },
+  {
+   "cg_ipo_id": "3211",
+   "company": "Encube Ethicals Ltd.",
+   "opened": "2026-12-03",
+   "recorded_at": "2026-12-03T14:36:51.047733+00:00",
+   "rule_says": "no",
+   "qib": 0.23,
+   "retail": 0.6,
+   "qib_bar": 20.52,
+   "retail_bar": 9.83
   }
  ],
  "scoreboard": {

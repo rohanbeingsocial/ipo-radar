@@ -10337,6 +10337,39 @@
    "retail": 0.6,
    "qib_bar": 20.52,
    "retail_bar": 9.83
+  },
+  {
+   "cg_ipo_id": "3177",
+   "company": "TMC Transformers (India) Ltd.",
+   "opened": "2026-12-04",
+   "recorded_at": "2026-12-04T14:36:35.558114+00:00",
+   "rule_says": "no",
+   "qib": 0.0,
+   "retail": 0.62,
+   "qib_bar": 20.52,
+   "retail_bar": 9.4
+  },
+  {
+   "cg_ipo_id": "2811",
+   "company": "Travelstack Tech Ltd.",
+   "opened": "2026-12-04",
+   "recorded_at": "2026-12-04T14:36:35.559747+00:00",
+   "rule_says": "no",
+   "qib": 0.24,
+   "retail": 0.09,
+   "qib_bar": 20.52,
+   "retail_bar": 9.4
+  },
+  {
+   "cg_ipo_id": "2774",
+   "company": "Integris Medtech Ltd.",
+   "opened": "2026-12-04",
+   "recorded_at": "2026-12-04T14:36:35.561271+00:00",
+   "rule_says": "no",
+   "qib": 0.0,
+   "retail": 0.32,
+   "qib_bar": 20.52,
+   "retail_bar": 9.4
   }
  ],
  "scoreboard": {

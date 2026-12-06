@@ -1,9 +1,5 @@
 {
- "run_at": "2026-12-05T20:02:24",
- "finished_at": "2026-12-05T20:07:37",
- "warnings": [
-  "chittorgarh report 82 (cg_issue) returned nothing",
-  "chittorgarh report 21 (cg_subs) returned nothing",
-  "2 IPOs from the last 60 days have no RHP report and none was added"
- ]
+ "run_at": "2026-12-06T20:00:48",
+ "finished_at": "2026-12-06T20:06:09",
+ "warnings": []
 }

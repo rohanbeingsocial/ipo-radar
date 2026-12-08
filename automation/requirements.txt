@@ -10,3 +10,4 @@ scikit-learn==1.6.1
 joblib==1.4.2
 openpyxl>=3.1
 kagglehub>=0.3
+kaggle>=2.2          # versions carry file + column descriptions (kaggle_publish.py)

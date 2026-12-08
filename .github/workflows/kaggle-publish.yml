@@ -32,5 +32,5 @@ jobs:
             echo "::notice::KAGGLE_API_TOKEN secret not set — skipping publish."
             exit 0
           fi
-          pip install --quiet kagglehub
+          pip install --quiet kagglehub "kaggle>=2.2"
           python automation/kaggle_publish.py

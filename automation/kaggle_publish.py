@@ -7,17 +7,21 @@ KAGGLE_API_TOKEN environment variable (GitHub repo secret). The dataset
 lives at kaggle.com/datasets/<token owner>/india-mainboard-ipos-20yr and
 is created automatically on the first run.
 
-Uses kagglehub rather than the kaggle CLI: the CLI's upload endpoints
-reject the newer KGAT_ access tokens (401), kagglehub accepts them and
-derives the username from the token so it never needs hardcoding.
+Each version goes up through the Kaggle CLI's Python API (kaggle>=2.2, which
+accepts the KGAT_ access tokens; 1.x answered them with 401) together with a
+dataset-metadata.json: the page description (DATASET_README), subtitle, tags,
+and a description for every file and every CSV column from kaggle_columns.json.
+Kaggle's usability score counts those descriptions, and only a new version can
+carry them. If the CLI can't be used, kagglehub uploads the files alone, as
+before, and the descriptions are missing from that version.
 
-kagglehub uploads files only. The dataset page's description (DATASET_README),
-subtitle, tags, licence (CC BY 4.0, named "Attribution 4.0 International (CC BY
-4.0)" in the API), sources and update frequency were set on 8 Dec 2026 with
-`kaggle datasets metadata --update` (Kaggle CLI 2.x); Kaggle keeps them across
-versions, so re-run that after changing DATASET_README. The data's licence is
-LICENSE at the repo root.
+The licence (CC BY 4.0, named "Attribution 4.0 International (CC BY 4.0)" in the
+API), sources and update frequency were set once on 8 Dec 2026 with
+`kaggle datasets metadata --update`; Kaggle keeps them across versions. The
+data's licence is LICENSE at the repo root.
 """
+import csv
+import json
 import os
 import shutil
 import sys
@@ -27,6 +31,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SLUG = "india-mainboard-ipos-20yr"
+SUBTITLE = "NSE/BSE mainboard IPOs since 2005: subscription, listing day, KPIs, returns"
+KEYWORDS = ["finance", "investing", "india", "tabular", "economics"]
+COLUMNS = ROOT / "automation" / "kaggle_columns.json"
 
 FILES = [
     ROOT / "ipodata" / "finalipodata.xlsx",
@@ -109,19 +116,72 @@ def main() -> int:
     with open(ROOT / "data" / "cg_issue.csv", encoding="utf-8", newline="") as f:
         n_ipos = sum(1 for _ in f) - 1
 
-    import kagglehub  # deferred so the no-credentials skip path needs no install
-
-    user = kagglehub.whoami()["username"]
-
     stage = Path(tempfile.mkdtemp(prefix="kaggle_stage_"))
     for p in FILES:
         shutil.copy2(p, stage / p.name)
     (stage / "README.md").write_text(DATASET_README, encoding="utf-8")
 
-    msg = f"auto refresh {datetime.now(timezone.utc):%Y-%m-%d} ({n_ipos} IPOs)"
-    kagglehub.dataset_upload(f"{user}/{SLUG}", str(stage), version_notes=msg)
+    msg = os.environ.get("KAGGLE_VERSION_NOTES") or \
+        f"auto refresh {datetime.now(timezone.utc):%Y-%m-%d} ({n_ipos} IPOs)"
+    done = publish_with_cli(stage, msg)
+    if done is None:
+        import kagglehub  # deferred so the no-credentials skip path needs no install
+
+        user = kagglehub.whoami()["username"]
+        kagglehub.dataset_upload(f"{user}/{SLUG}", str(stage), version_notes=msg)
+        print(f"published kaggle.com/datasets/{user}/{SLUG} (without descriptions): {msg}")
+        return 0
+    return 0 if done else 1
+
+
+def resources(stage: Path) -> list:
+    """File and column descriptions for every staged file, from kaggle_columns.json.
+    Columns follow each CSV's own header, so a column a source adds still uploads,
+    only without a description until one is added (the log names it)."""
+    files = json.loads(COLUMNS.read_text(encoding="utf-8"))["files"]
+    out = []
+    for p in sorted(stage.iterdir()):
+        spec = files.get(p.name, {})
+        r = {"path": p.name, "description": spec.get("description", "")}
+        if p.suffix == ".csv":
+            with p.open(encoding="utf-8", newline="") as f:
+                header = next(csv.reader(f))
+            cols = {k.strip(): v for k, v in spec.get("columns", {}).items()}
+            r["schema"] = {"fields": [{"name": h, "description": cols.get(h.strip(), "")} for h in header]}
+            undocumented = [h for h in header if h.strip() not in cols]
+            if undocumented:
+                print(f"  {p.name}: no description in kaggle_columns.json for {undocumented}")
+        out.append(r)
+    return out
+
+
+def publish_with_cli(stage: Path, msg: str):
+    """New version through the Kaggle CLI's API, carrying the descriptions.
+    True when published, False when Kaggle refused it, None when the CLI can't
+    be used here (the caller then uploads with kagglehub)."""
+    try:
+        from kaggle.api.kaggle_api_extended import KaggleApi
+
+        api = KaggleApi()
+        api.authenticate()
+        user = api.get_config_value("username")
+        if not user:
+            raise RuntimeError("no username after authenticating")
+    except (Exception, SystemExit) as e:  # noqa: BLE001 - any CLI problem means "use kagglehub"
+        print(f"  kaggle CLI unavailable ({type(e).__name__}); uploading with kagglehub instead")
+        return None
+    meta = {"id": f"{user}/{SLUG}", "title": DATASET_README.splitlines()[0].lstrip("# ").strip(),
+            "subtitle": SUBTITLE, "description": DATASET_README, "keywords": KEYWORDS,
+            "resources": resources(stage)}
+    (stage / "dataset-metadata.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
+    res = api.dataset_create_version(str(stage), version_notes=msg, quiet=True, dir_mode="skip")
+    if res is None or str(getattr(res, "status", "")).lower() != "ok":
+        print(f"Kaggle refused the version: {getattr(res, 'error', None) or 'no response'}")
+        return False
+    if getattr(res, "invalidTags", None):
+        print(f"  tags Kaggle did not accept: {res.invalidTags}")
     print(f"published kaggle.com/datasets/{user}/{SLUG}: {msg}")
-    return 0
+    return True
 
 
 if __name__ == "__main__":

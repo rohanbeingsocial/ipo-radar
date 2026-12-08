@@ -12,9 +12,11 @@ reject the newer KGAT_ access tokens (401), kagglehub accepts them and
 derives the username from the token so it never needs hardcoding.
 
 kagglehub uploads files only. The dataset page's description (DATASET_README),
-subtitle and tags were set once, on 8 Dec 2026, with `kaggle datasets metadata
---update` (Kaggle CLI 2.x); Kaggle keeps them across versions, so re-run that
-after changing DATASET_README.
+subtitle, tags, licence (CC BY 4.0, named "Attribution 4.0 International (CC BY
+4.0)" in the API), sources and update frequency were set on 8 Dec 2026 with
+`kaggle datasets metadata --update` (Kaggle CLI 2.x); Kaggle keeps them across
+versions, so re-run that after changing DATASET_README. The data's licence is
+LICENSE at the repo root.
 """
 import os
 import shutil
@@ -74,11 +76,19 @@ Key columns are documented row-by-row in the workbook's **ReadMe** sheet.
 - **Yahoo Finance** daily closes for post-listing paths; long-horizon coverage
   skews to survivors (delisted names drop out), so treat 24m columns accordingly.
 
-## License / disclaimer
+## License
 
-Compiled facts from the public sources credited above; verify against primary
-sources before relying on any figure. **This dataset is for research and
-education. It is not investment advice and not a recommendation.**
+© 2026 Rohan Deogaonkar. This compilation (the selection, cleaning, joins and computed
+columns such as post-listing outcomes, NIFTY context and category shares) is licensed under
+**CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/): use it for anything, including
+commercially, as long as you credit *Rohan Deogaonkar, "India Mainboard IPOs: 20 Years of
+Data", Kaggle*. The licence covers this compilation only: the underlying facts and material
+from the sources credited above stay with them, under their own terms.
+
+## Disclaimer
+
+Verify against primary sources before relying on any figure. **This dataset is for research
+and education. It is not investment advice and not a recommendation.**
 """
 
 

@@ -145,3 +145,11 @@ docs/       The ten project deliverables (see below)
 8. [Development roadmap](docs/08-roadmap.md)
 9. [Monetization opportunities](docs/09-monetization.md)
 10. [Risks & limitations](docs/10-risks-limitations.md)
+
+## License
+
+The dataset (`ipodata/`, `data/` and `docs/data/`, also on Kaggle as
+[India Mainboard IPOs: 20 Years of Data](https://www.kaggle.com/datasets/rohandeogaonkar/india-mainboard-ipos-20yr))
+is © 2026 Rohan Deogaonkar under [CC BY 4.0](LICENSE): use it for anything, including
+commercially, as long as you credit it. The licence covers the compilation only, not the
+underlying facts or the sources' own material. The source code is not covered by it.

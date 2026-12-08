@@ -10,10 +10,17 @@ is created automatically on the first run.
 Each version goes up through the Kaggle CLI's Python API (kaggle>=2.2, which
 accepts the KGAT_ access tokens; 1.x answered them with 401) together with a
 dataset-metadata.json: the page description (DATASET_README), subtitle, tags,
-and a description for every file and every CSV column from kaggle_columns.json.
-Kaggle's usability score counts those descriptions, and only a new version can
-carry them. If the CLI can't be used, kagglehub uploads the files alone, as
-before, and the descriptions are missing from that version.
+and a description for every file from kaggle_columns.json. If the CLI can't be
+used, kagglehub uploads the files alone, as before.
+
+Column descriptions: Kaggle stores none of those sent through its API (checked
+8 Dec 2026 with CLI 2.2.5: neither a new version nor `kaggle datasets metadata
+--update` kept them, though both are accepted). They were saved instead from
+the dataset page, through the call its own Edit button makes, for every CSV
+column and every workbook sheet, from kaggle_columns.json (whose xlsx entries
+hold one description per column name, written to hold for every sheet that
+has it). The CSV columns are still sent with each version, which costs
+nothing and logs any column kaggle_columns.json lacks.
 
 The licence (CC BY 4.0, named "Attribution 4.0 International (CC BY 4.0)" in the
 API), sources and update frequency were set once on 8 Dec 2026 with

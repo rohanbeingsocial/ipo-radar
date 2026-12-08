@@ -5,8 +5,8 @@
 #   -> commit + push to GitHub (Pages redeploys) -> publish to Kaggle if the dataset changed
 #   Sundays also retrain the models (promotion is still gated inside retrain.py).
 #
-# Secrets live outside the repo: Dhan creds are read from IPOSeller's .env (it rotates
-# the token), the Kaggle token from ~/.kaggle/access_token, and pushes use a deploy key
+# Secrets live outside the repo: Dhan creds are read from Meridian's .env (it follows the
+# Options Dashboard's token), the Kaggle token from ~/.kaggle/access_token, and pushes use a deploy key
 # that can write only to this repository.
 set -uo pipefail
 

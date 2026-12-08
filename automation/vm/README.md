@@ -17,7 +17,9 @@ sudo systemctl daemon-reload && sudo systemctl enable --now ipo-radar-daily.time
 ```
 
 Optional secrets (never in the repo): `~/.kaggle/access_token` (Kaggle publish) and
-Dhan creds via `DHAN_ENV_FILE` (defaults to `~/iposeller/.env`). Without them the run
+Dhan creds via `DHAN_ENV_FILE` (defaults to `~/meridian/.env`, where Meridian keeps the
+Options Dashboard's token current; never make a token of its own, since Dhan allows one
+per client). A dead token adds a warning to `run_status.json`. Without them the run
 still works: LTPs fall back to Chittorgarh, NIFTY to NSE's daily series, and the
 Kaggle step skips.
 

@@ -1,9 +1,11 @@
 """Minimal Dhan v2 REST client: index candles and last traded prices.
 
 Credentials are never stored in this repo. They are read from the environment
-(DHAN_CLIENT_ID / DHAN_ACCESS_TOKEN) or, on the VM, from IPOSeller's .env
-(DHAN_ENV_FILE, default ~/iposeller/.env) — IPOSeller already rotates that
-token daily, so this pipeline rides on it instead of keeping its own.
+(DHAN_CLIENT_ID / DHAN_ACCESS_TOKEN) or, on the VM, from Meridian's .env
+(DHAN_ENV_FILE, default ~/meridian/.env). Meridian keeps the Options Dashboard's
+token current there, so this pipeline rides on it instead of keeping its own:
+Dhan allows one live token per client, and a token of its own would kill theirs.
+Only those two keys are read from the file, and neither is ever printed.
 Everything here is optional: with no (or an expired) token every call returns
 None and callers fall back to Yahoo / Chittorgarh.
 """
@@ -32,7 +34,7 @@ def creds():
         return _creds or None
     cid, tok = os.environ.get("DHAN_CLIENT_ID"), os.environ.get("DHAN_ACCESS_TOKEN")
     if not (cid and tok):
-        env = Path(os.environ.get("DHAN_ENV_FILE", Path.home() / "iposeller" / ".env"))
+        env = Path(os.environ.get("DHAN_ENV_FILE", Path.home() / "meridian" / ".env"))
         if env.exists():
             kv = {}
             for line in env.read_text(encoding="utf-8").splitlines():

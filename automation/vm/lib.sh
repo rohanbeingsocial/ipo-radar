@@ -8,7 +8,9 @@ setup_run() {
   find "$LOG_DIR" -name '*.log' -mtime +60 -delete
   cd "$REPO" || exit 1
   export PYTHONUNBUFFERED=1                         # stream progress into the log as it happens
-  export DHAN_ENV_FILE="${DHAN_ENV_FILE:-$HOME/iposeller/.env}"
+  # Meridian saves the Options Dashboard's Dhan token there within a minute of each renew
+  # (07:00 / 19:00 IST); only DHAN_CLIENT_ID and DHAN_ACCESS_TOKEN are read from it
+  export DHAN_ENV_FILE="${DHAN_ENV_FILE:-$HOME/meridian/.env}"
   if [ -f "$HOME/.kaggle/access_token" ]; then
     KAGGLE_API_TOKEN="$(cat "$HOME/.kaggle/access_token")"
     export KAGGLE_API_TOKEN

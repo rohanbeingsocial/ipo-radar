@@ -1054,7 +1054,10 @@ def main():
     _step("5b) nifty 50", nifty.refresh_daily)
     lst = pd.read_csv(DATA / "cg_issue.csv")["Listing Date"]
     _step("5c) nifty at listing", nifty.refresh_listing, pdate(lst))
-    _step("5d) last traded prices", finalsheet.refresh_ltp)
+    if _step("5d) last traded prices", finalsheet.refresh_ltp) == 0:
+        # refresh_ltp returns 0 when the Dhan token is missing or expired: LTPs then stay
+        # frozen, which went unseen from Oct to Dec 2026 when the token file disappeared
+        warn("no last traded prices refreshed: Dhan token missing or expired (DHAN_ENV_FILE)")
     _step("5e) finalipodata sheet", finalsheet.build)
     write_run_status(started)
     print(f"done ({len(WARNINGS)} warnings)")

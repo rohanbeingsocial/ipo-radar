@@ -10,6 +10,11 @@ is created automatically on the first run.
 Uses kagglehub rather than the kaggle CLI: the CLI's upload endpoints
 reject the newer KGAT_ access tokens (401), kagglehub accepts them and
 derives the username from the token so it never needs hardcoding.
+
+kagglehub uploads files only. The dataset page's description (DATASET_README),
+subtitle and tags were set once, on 8 Dec 2026, with `kaggle datasets metadata
+--update` (Kaggle CLI 2.x); Kaggle keeps them across versions, so re-run that
+after changing DATASET_README.
 """
 import os
 import shutil
@@ -36,7 +41,7 @@ FILES = [
 DATASET_README = """\
 # India Mainboard IPOs: 20 Years of Data
 
-NSE/BSE **mainboard** IPOs from 2004 onward — issue structure, category-wise
+NSE/BSE **mainboard** IPOs from 2005 onward — issue structure, category-wise
 subscription, listing-day prices, KPIs, market context and post-listing price
 paths out to 24 months. Refreshed daily from a self-updating pipeline
 (https://github.com/rohanbeingsocial/ipo-radar) that pulls Chittorgarh's IPO

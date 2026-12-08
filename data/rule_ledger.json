@@ -10382,6 +10382,28 @@
    "retail": 0.49,
    "qib_bar": 18.97,
    "retail_bar": 8.47
+  },
+  {
+   "cg_ipo_id": "2833",
+   "company": "Mehta Hitech Industries Ltd.",
+   "opened": "2026-12-08",
+   "recorded_at": "2026-12-08T14:37:04.380567+00:00",
+   "rule_says": "no",
+   "qib": 1.52,
+   "retail": 1.09,
+   "qib_bar": 17.31,
+   "retail_bar": 7.81
+  },
+  {
+   "cg_ipo_id": "2799",
+   "company": "Milestone Gears Ltd.",
+   "opened": "2026-12-08",
+   "recorded_at": "2026-12-08T14:37:04.382211+00:00",
+   "rule_says": "no",
+   "qib": 0.54,
+   "retail": 0.04,
+   "qib_bar": 17.31,
+   "retail_bar": 7.81
   }
  ],
  "scoreboard": {

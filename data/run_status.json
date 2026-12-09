@@ -1,7 +1,8 @@
 {
- "run_at": "2026-12-08T20:01:26",
- "finished_at": "2026-12-08T20:07:01",
+ "run_at": "2026-12-09T20:01:24",
+ "finished_at": "2026-12-09T20:06:28",
  "warnings": [
-  "1 IPOs from the last 60 days have no RHP report and none was added"
+  "1 IPOs from the last 60 days have no RHP report and none was added",
+  "no last traded prices refreshed: Dhan token missing or expired (DHAN_ENV_FILE)"
  ]
 }

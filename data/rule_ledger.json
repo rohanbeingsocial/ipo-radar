@@ -9037,7 +9037,8 @@
    "retail": 19.04,
    "qib_bar": 35.78,
    "retail_bar": 8.57,
-   "ret_6m_from_listing": 23.8
+   "ret_6m_from_listing": 23.8,
+   "ret_12m_from_listing": 29.1
   },
   {
    "cg_ipo_id": "2462",
@@ -9325,7 +9326,8 @@
    "qib": 0.72,
    "retail": 4.4,
    "qib_bar": 7.76,
-   "retail_bar": 2.97
+   "retail_bar": 2.97,
+   "ret_6m_from_listing": 37.3
   },
   {
    "cg_ipo_id": "2686",
@@ -9336,7 +9338,8 @@
    "qib": 174.98,
    "retail": 95.3,
    "qib_bar": 7.76,
-   "retail_bar": 2.97
+   "retail_bar": 2.97,
+   "ret_6m_from_listing": 64.9
   },
   {
    "cg_ipo_id": "2641",
@@ -10404,24 +10407,46 @@
    "retail": 0.04,
    "qib_bar": 17.31,
    "retail_bar": 7.81
+  },
+  {
+   "cg_ipo_id": "2797",
+   "company": "InCred Holdings Ltd.",
+   "opened": "2026-12-09",
+   "recorded_at": "2026-12-09T14:36:31.436764+00:00",
+   "rule_says": "no",
+   "qib": 0.67,
+   "retail": 0.05,
+   "qib_bar": 14.8,
+   "retail_bar": 6.65
+  },
+  {
+   "cg_ipo_id": "2006",
+   "company": "Veritas Finance Ltd.",
+   "opened": "2026-12-09",
+   "recorded_at": "2026-12-09T14:36:31.438393+00:00",
+   "rule_says": "no",
+   "qib": 0.13,
+   "retail": 0.03,
+   "qib_bar": 14.8,
+   "retail_bar": 6.65
   }
  ],
  "scoreboard": {
   "ret_6m_from_listing": {
    "n_rule": 87,
-   "n_rest": 547,
+   "n_rest": 549,
    "rule_median": 9.8,
-   "rest_median": -4.7,
-   "edge_pp": 14.5,
+   "rest_median": -4.6,
+   "edge_pp": 14.4,
    "rule_win_rate": 0.57,
    "rest_win_rate": 0.44
   },
   "ret_12m_from_listing": {
    "n_rule": 86,
-   "n_rest": 525,
+   "n_rest": 526,
    "rule_median": 3.3,
-   "rest_median": -12.0,
-   "edge_pp": 15.3,
+   "rest_median": -11.9,
+   "edge_pp": 15.2,
    "rule_win_rate": 0.56,
    "rest_win_rate": 0.42
   }

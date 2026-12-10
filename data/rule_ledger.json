@@ -9350,7 +9350,8 @@
    "qib": 1.02,
    "retail": 1.63,
    "qib_bar": 6.25,
-   "retail_bar": 2.97
+   "retail_bar": 2.97,
+   "ret_6m_from_listing": -28.2
   },
   {
    "cg_ipo_id": "2678",
@@ -10429,15 +10430,37 @@
    "retail": 0.03,
    "qib_bar": 14.8,
    "retail_bar": 6.65
+  },
+  {
+   "cg_ipo_id": "2660",
+   "company": "Lalbaba Engineering Ltd.",
+   "opened": "2026-12-10",
+   "recorded_at": "2026-12-10T14:35:28.040019+00:00",
+   "rule_says": "no",
+   "qib": 0.06,
+   "retail": 0.51,
+   "qib_bar": 14.8,
+   "retail_bar": 5.94
+  },
+  {
+   "cg_ipo_id": "3164",
+   "company": "Social Worth Technologies Ltd.",
+   "opened": "2026-12-10",
+   "recorded_at": "2026-12-10T14:35:28.041582+00:00",
+   "rule_says": "no",
+   "qib": 1.05,
+   "retail": 0.04,
+   "qib_bar": 14.8,
+   "retail_bar": 5.94
   }
  ],
  "scoreboard": {
   "ret_6m_from_listing": {
    "n_rule": 87,
-   "n_rest": 549,
+   "n_rest": 550,
    "rule_median": 9.8,
-   "rest_median": -4.6,
-   "edge_pp": 14.4,
+   "rest_median": -4.7,
+   "edge_pp": 14.5,
    "rule_win_rate": 0.57,
    "rest_win_rate": 0.44
   },

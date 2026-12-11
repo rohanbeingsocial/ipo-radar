@@ -10452,6 +10452,28 @@
    "retail": 0.04,
    "qib_bar": 14.8,
    "retail_bar": 5.94
+  },
+  {
+   "cg_ipo_id": "3227",
+   "company": "Atomberg Technologies IPO O",
+   "opened": "2026-12-11",
+   "recorded_at": "2026-12-11T14:38:36.259363+00:00",
+   "rule_says": "no",
+   "qib": 0.97,
+   "retail": 4.94,
+   "qib_bar": 13.42,
+   "retail_bar": 5.77
+  },
+  {
+   "cg_ipo_id": "2843",
+   "company": "Oravel Stays (OYO) IPO O",
+   "opened": "2026-12-11",
+   "recorded_at": "2026-12-11T14:38:36.261055+00:00",
+   "rule_says": "no",
+   "qib": 0.55,
+   "retail": 0.52,
+   "qib_bar": 13.42,
+   "retail_bar": 5.77
   }
  ],
  "scoreboard": {

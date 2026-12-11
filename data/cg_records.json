@@ -38670,59 +38670,6 @@ null
 "2006": {
 "company_name": "Veritas Finance Ltd.",
 "face_value": 10,
-"financials": {
-"basis": "Restated",
-"periods": [
-"30 Sep 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"30 Sep 2024"
-],
-"rows": {
-"Assets": [
-12426.33,
-10633.65,
-8515.63,
-6421.59
-],
-"EBITDA": [
-647.45,
-1046.45,
-900.31,
-660.94
-],
-"NET Worth": [
-3336.71,
-3127.66,
-2783.18,
-2329.55
-],
-"Profit After Tax": [
-209.18,
-330.4,
-295.11,
-245.05
-],
-"Reserves and Surplus": [
-3205.34,
-2996.3,
-2651.81,
-2202.04
-],
-"Total Borrowing": [
-8908.97,
-7374.1,
-5629.24,
-3995.81
-],
-"Total Income": [
-1094.86,
-1848.6,
-1557.4,
-1117.49
-]
-}
-},
 "id": 2006,
 "ipo_industry": "126",
 "issue_category": "Mainline",
@@ -42808,53 +42755,6 @@ null,
 "company_name": "EAAA India Alternatives Ltd.",
 "face_value": 5,
 "final_prospectus": "https://nsearchives.nseindia.in/corporate/FP_INE528L01027_29OCT2026.pdf",
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-2101.84,
-2170.28,
-2085.07,
-1769.66
-],
-"NET Worth": [
-1160.38,
-1075.54,
-966.45,
-729.48
-],
-"Profit After Tax": [
-80.71,
-265.2,
-229.78,
-175.16
-],
-"Reserves and Surplus": [
-1128.24,
-1043.4,
-934.31,
-480.64
-],
-"Total Borrowing": [
-399.2,
-441.03,
-507.49,
-444.83
-],
-"Total Income": [
-336.13,
-963.76,
-786.54,
-584.25
-]
-}
-},
 "id": 2061,
 "il_bse_script_code": 545008,
 "il_ipo_listing_date": "November 2, 2026",
@@ -43356,59 +43256,6 @@ null,
 "company_name": "SFC Environmental Technologies Ltd.",
 "face_value": 2,
 "final_prospectus": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sfc-environmental-technologies-ltd-prospectus_105531.html",
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-1224.56,
-1323.43,
-999.47,
-904.94
-],
-"EBITDA": [
-9.86,
-235.81,
-207.48,
-193.25
-],
-"NET Worth": [
-805.49,
-804.17,
-648.68,
-534.3
-],
-"Profit After Tax": [
-1.48,
-160.21,
-152.01,
-144.17
-],
-"Reserves and Surplus": [
-784.14,
-782.63,
-628.54,
-526.41
-],
-"Total Borrowing": [
-204.77,
-195.64,
-83.71,
-139.16
-],
-"Total Income": [
-137.9,
-821.27,
-726.96,
-676.74
-]
-}
-},
 "id": 2070,
 "il_bse_script_code": 545009,
 "il_ipo_listing_date": "November 3, 2026",
@@ -48573,59 +48420,6 @@ null,
 "company_name": "Paras Healthcare Ltd.",
 "face_value": 1,
 "final_prospectus": "https://www.sebi.gov.in/filings/public-issues/oct-2026/paras-healthcare-limited-prospectus_105471.html",
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-2202.88,
-2071.14,
-1810.45,
-1477.66
-],
-"EBITDA": [
-113.48,
-335.58,
-156.46,
-154.41
-],
-"NET Worth": [
-444.96,
-394.94,
-280.49,
-338.51
-],
-"Profit After Tax": [
-49.68,
-43.83,
--57.98,
--15.33
-],
-"Reserves and Surplus": [
-434.86,
-384.84,
-270.73,
-328.75
-],
-"Total Borrowing": [
-1429.49,
-1393.86,
-1232.12,
-923.92
-],
-"Total Income": [
-478.75,
-1628.78,
-1314.21,
-1151.02
-]
-}
-},
 "id": 2256,
 "il_bse_script_code": 545005,
 "il_ipo_listing_date": "October 28, 2026",
@@ -52456,59 +52250,6 @@ null
 "company_name": "Fusion CX Ltd.",
 "face_value": 1,
 "final_prospectus": "https://www.chittorgarh.net/reports/ipo_notes/prospectus-fusion-cx-ltd.pdf",
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-1367.85,
-1385.15,
-1143.25,
-768.02
-],
-"EBITDA": [
-95.09,
-329.87,
-197.78,
-104.62
-],
-"NET Worth": [
-610.84,
-552.46,
-354.58,
-270.15
-],
-"Profit After Tax": [
-55.7,
-169.84,
-74.31,
-36.26
-],
-"Reserves and Surplus": [
-607.01,
-547.97,
-345.76,
-258.54
-],
-"Total Borrowing": [
-238.13,
-266.86,
-306.73,
-210.61
-],
-"Total Income": [
-503.85,
-1851.83,
-1352.03,
-1021.53
-]
-}
-},
 "id": 2455,
 "il_bse_script_code": 544995,
 "il_ipo_listing_date": "October 22, 2026",
@@ -54486,59 +54227,6 @@ null
 "company_name": "Foodlink F&B Holdings (India) Ltd.",
 "face_value": 2,
 "final_prospectus": "https://www.sebi.gov.in/filings/public-issues/nov-2026/foodlink-fandb-holdings-india-limited-prospectus_85365.html",
-"financials": {
-"basis": "Restated",
-"periods": [
-"30 Sep 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-443.99,
-454.32,
-318.59,
-268.13
-],
-"EBITDA": [
-16.15,
-78.43,
-61.45,
-30.63
-],
-"NET Worth": [
-216.01,
-229.35,
-106.22,
-79.59
-],
-"Profit After Tax": [
--16.15,
-29.11,
-14.26,
--15.35
-],
-"Reserves and Surplus": [
-205.55,
-218.89,
-96.26,
-77.94
-],
-"Total Borrowing": [
-null,
-24.29,
-35.88,
-35.3
-],
-"Total Income": [
-222.18,
-572.26,
-455.4,
-380.17
-]
-}
-},
 "id": 2493,
 "il_bse_script_code": 545033,
 "il_ipo_listing_date": "December 3, 2026",
@@ -54727,6 +54415,61 @@ null,
 "shares_offered_total": 21863309,
 "total_shareholding_post_issue": 75349197,
 "total_shareholding_pre_issue": 54485888
+},
+"2499": {
+"company_name": "Sillverton Industries Ltd.",
+"face_value": 5,
+"id": 2499,
+"ipo_industry": "39",
+"issue_category": "Mainline",
+"issue_close_date": "December 18, 2026",
+"issue_open_date": "December 16, 2026",
+"issue_price_lower": 68,
+"issue_price_upper": 72,
+"issue_process_type": "BB",
+"issue_size_fresh_in_shares": 35527777,
+"issue_size_in_amt": "4249999944.00",
+"issue_size_in_shares": 59027777,
+"issue_size_ofs_in_shares": 23500000,
+"kpi_as_of_date": "2026-03-31",
+"kpi_debt_equity": "0.93",
+"kpi_ebitda": "16.13%",
+"kpi_eps": "4.14",
+"kpi_eps_post": "5.38",
+"kpi_pat_margin": "9.80%",
+"kpi_roce": "15.28%",
+"kpi_roe": "18.92%",
+"kpi_ronw": "18.92%",
+"latest_fy_dt": "March 31, 2026",
+"listing_day_closing_price": "$NaN",
+"market_cap": "₹2,023.07 Cr",
+"market_cap_pre": "1767.27",
+"market_lot_size": 208,
+"nav": "21.87",
+"pe_ratio": 17.39,
+"post_pe_ratio": 13.38,
+"price_to_book_value": "3.29",
+"promoter_shareholding_post_issue": "79.07%",
+"promoter_shareholding_pre_issue": "100%",
+"prospectus_drhp": "https://www.sebi.gov.in/filings/public-issues/jul-2025/sillverton-industries-limited_95023.html",
+"prospectus_rhp": "https://sillvertonindustries.com/assets/downloads/rhp/red-herring-prospectus.pdf",
+"shares_offered_anchor_investor": 0,
+"shares_offered_big_nii": 0,
+"shares_offered_emp": 0,
+"shares_offered_market_maker": 0,
+"shares_offered_nii": 0,
+"shares_offered_nii_percentage_temp": "Not less than 15% of the Offer",
+"shares_offered_others": 0,
+"shares_offered_qib": 0,
+"shares_offered_qib_ex_anchor": 0,
+"shares_offered_qib_percentage_temp": "Not more than 50% of the Offer",
+"shares_offered_qib_with_anchor": 0,
+"shares_offered_rii": 0,
+"shares_offered_rii_percentage_temp": "Not less than 35% of the Offer",
+"shares_offered_small_nii": 0,
+"shares_offered_total": 0,
+"total_shareholding_post_issue": 280982145,
+"total_shareholding_pre_issue": 245454368
 },
 "25": {
 "company_name": "Ruchira Papers Ltd.",
@@ -57162,59 +56905,6 @@ null
 "company_name": "Sahajanand Medical Technologies Ltd.",
 "face_value": 1,
 "final_prospectus": "https://smtpl.com/sites/default/files/2026-10/Prospectus%20%281%29.pdf",
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-1309.0,
-1276.43,
-1094.9,
-970.58
-],
-"EBITDA": [
-48.58,
-170.66,
-128.02,
-110.05
-],
-"NET Worth": [
-631.72,
-616.05,
-545.23,
-526.3
-],
-"Profit After Tax": [
-15.09,
-69.08,
-25.15,
--7.35
-],
-"Reserves and Surplus": [
-706.86,
-692.48,
-580.71,
-556.57
-],
-"Total Borrowing": [
-320.63,
-269.53,
-224.96,
-175.27
-],
-"Total Income": [
-354.33,
-1218.73,
-1035.96,
-908.59
-]
-}
-},
 "id": 2550,
 "il_bse_script_code": 545001,
 "il_ipo_listing_date": "October 23, 2026",
@@ -57528,59 +57218,6 @@ null
 "company_name": "BLS Polymers Ltd.",
 "face_value": 10,
 "final_prospectus": "https://www.sebi.gov.in/filings/public-issues/oct-2026/bls-polymers-limited-prospectus_105357.html",
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-231.34,
-206.13,
-179.14,
-168.49
-],
-"EBITDA": [
-16.21,
-46.6,
-39.66,
-21.05
-],
-"NET Worth": [
-105.17,
-94.93,
-67.94,
-46.83
-],
-"Profit After Tax": [
-10.23,
-27.01,
-21.14,
-7.52
-],
-"Reserves and Surplus": [
-60.14,
-49.9,
-58.34,
-37.23
-],
-"Total Borrowing": [
-62.91,
-51.72,
-73.92,
-93.77
-],
-"Total Income": [
-107.81,
-354.41,
-336.7,
-301.5
-]
-}
-},
 "id": 2559,
 "il_bse_script_code": 545011,
 "il_ipo_listing_date": "November 3, 2026",
@@ -59966,53 +59603,6 @@ null,
 "company_name": "HD Fire Protect Ltd.",
 "face_value": 5,
 "final_prospectus": "https://www.sebi.gov.in/filings/public-issues/oct-2026/hd-fire-protect-limited-prospectus_105337.html",
-"financials": {
-"basis": "Restated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-477.6,
-432.03,
-450.08,
-392.63
-],
-"EBITDA": [
-29.73,
-150.46,
-138.01,
-106.63
-],
-"NET Worth": [
-null,
-375.93,
-396.01,
-342.19
-],
-"Profit After Tax": [
-23.87,
-116.79,
-109.72,
-87.92
-],
-"Reserves and Surplus": [
-309.93,
-286.07,
-302.59,
-332.19
-],
-"Total Income": [
-114.07,
-505.12,
-450.68,
-392.02
-]
-}
-},
 "id": 2628,
 "il_bse_script_code": 544994,
 "il_ipo_listing_date": "October 21, 2026",
@@ -60313,6 +59903,61 @@ null,
 "total_shareholding_post_issue": 51603472,
 "total_shareholding_pre_issue": 38702472
 },
+"2643": {
+"company_name": "Appl Containers Ltd.",
+"face_value": 10,
+"id": 2643,
+"ipo_industry": "162",
+"issue_category": "Mainline",
+"issue_close_date": "December 21, 2026",
+"issue_open_date": "December 17, 2026",
+"issue_price_lower": 774,
+"issue_price_upper": 819,
+"issue_process_type": "BB",
+"issue_size_fresh_in_shares": 1230000,
+"issue_size_in_amt": "3067155000.00",
+"issue_size_in_shares": 3745000,
+"issue_size_ofs_in_shares": 2515000,
+"kpi_as_of_date": "2026-03-31",
+"kpi_debt_equity": "0.26",
+"kpi_ebitda": "19.37%",
+"kpi_eps": "11.46",
+"kpi_eps_post": "8.90",
+"kpi_pat_margin": "12.98%",
+"kpi_roce": "17.77%",
+"kpi_roe": "26.67%",
+"kpi_ronw": "16.84%",
+"latest_fy_dt": "March 31, 2026",
+"listing_day_closing_price": "$NaN",
+"market_cap": "₹1,225.11 Cr",
+"market_cap_pre": "1124.37",
+"market_lot_size": 18,
+"nav": "70.44",
+"pe_ratio": 71.47,
+"post_pe_ratio": 92.02,
+"price_to_book_value": "18.67",
+"promoter_shareholding_post_issue": "71.40%",
+"promoter_shareholding_pre_issue": "96.12%",
+"prospectus_drhp": "https://nsearchives.nseindia.com/corporate/Registration_26092025061806_DRHP_APPL_Containers_Limited.pdf",
+"prospectus_rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html",
+"shares_offered_anchor_investor": 0,
+"shares_offered_big_nii": 0,
+"shares_offered_emp": 0,
+"shares_offered_market_maker": 0,
+"shares_offered_nii": 0,
+"shares_offered_nii_percentage_temp": "Not less than 15% of the Offer",
+"shares_offered_others": 0,
+"shares_offered_qib": 0,
+"shares_offered_qib_ex_anchor": 0,
+"shares_offered_qib_percentage_temp": "Not more than 50% of the Offer Size",
+"shares_offered_qib_with_anchor": 0,
+"shares_offered_rii": 0,
+"shares_offered_rii_percentage_temp": "Not less than 35% of the Offer",
+"shares_offered_small_nii": 0,
+"shares_offered_total": 0,
+"total_shareholding_post_issue": 14958570,
+"total_shareholding_pre_issue": 13728570
+},
 "2647": {
 "company_name": "Elevate Campuses Ltd.",
 "face_value": 1,
@@ -60431,6 +60076,47 @@ null,
 "shares_offered_total": 58011049,
 "total_shareholding_post_issue": 168531037,
 "total_shareholding_pre_issue": 110519988
+},
+"2649": {
+"company_name": "Hotel Polo Towers Ltd.",
+"face_value": 2,
+"id": 2649,
+"ipo_industry": "80",
+"issue_category": "Mainline",
+"issue_process_type": "BB",
+"issue_size_fresh_in_shares": 0,
+"issue_size_in_amt": "0.00",
+"issue_size_in_shares": 0,
+"issue_size_ofs_in_shares": 7120030,
+"kpi_as_of_date": "2025-03-31",
+"kpi_ebitda": "44.60%",
+"kpi_eps": "3.82",
+"kpi_pat_margin": "17.87%",
+"kpi_roce": "15.90%",
+"kpi_ronw": "19.70%",
+"latest_fy_dt": "March 31, 2025",
+"listing_day_closing_price": "$NaN",
+"market_cap": "To be declared",
+"nav": "19.38",
+"promoter_shareholding_pre_issue": "100%",
+"prospectus_drhp": "https://www.bseindia.com/corporates/download/382827/IPO%20Prior/HPTLDRHP_20250928184848.pdf",
+"shares_offered_anchor_investor": 0,
+"shares_offered_big_nii": 0,
+"shares_offered_emp": 0,
+"shares_offered_market_maker": 0,
+"shares_offered_nii": 0,
+"shares_offered_nii_percentage_temp": "Not less than 15% of the Net Offer",
+"shares_offered_others": 0,
+"shares_offered_qib": 0,
+"shares_offered_qib_ex_anchor": 0,
+"shares_offered_qib_percentage_temp": "Not more than 50% of the Net Offer",
+"shares_offered_qib_with_anchor": 0,
+"shares_offered_rii": 0,
+"shares_offered_rii_percentage_temp": "Not less than 35% of the Net Offer",
+"shares_offered_small_nii": 0,
+"shares_offered_total": 0,
+"total_shareholding_post_issue": 0,
+"total_shareholding_pre_issue": 57873000
 },
 "265": {
 "company_name": "Ramky Infrastructure Ltd.",
@@ -61026,59 +60712,6 @@ null,
 "2660": {
 "company_name": "Lalbaba Engineering Ltd.",
 "face_value": 5,
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-732.42,
-771.54,
-586.96,
-435.66
-],
-"EBITDA": [
-36.49,
-150.34,
-97.48,
-71.84
-],
-"NET Worth": [
-253.08,
-241.15,
-181.63,
-140.85
-],
-"Profit After Tax": [
-14.69,
-71.36,
-42.44,
-26.61
-],
-"Reserves and Surplus": [
-203.06,
-191.13,
-131.36,
-65.64
-],
-"Total Borrowing": [
-342.03,
-369.22,
-264.72,
-197.02
-],
-"Total Income": [
-221.51,
-1097.95,
-773.45,
-600.44
-]
-}
-},
 "id": 2660,
 "ipo_industry": "162",
 "issue_category": "Mainline",
@@ -61095,6 +60728,7 @@ null,
 "kpi_debt_equity": "1.44",
 "kpi_ebitda": "13.75%",
 "kpi_eps": "6.97",
+"kpi_eps_post": "4.96",
 "kpi_pat_margin": "6.50%",
 "kpi_roce": "24.79%",
 "kpi_roe": "27.93%",
@@ -61102,8 +60736,12 @@ null,
 "latest_fy_dt": "March 31, 2026",
 "listing_day_closing_price": "$NaN",
 "market_cap": "₹5,000.63 Cr",
+"market_cap_pre": "4320.63",
 "market_lot_size": 35,
 "nav": "23.67",
+"pe_ratio": 60.55,
+"post_pe_ratio": 85.08,
+"price_to_book_value": "17.83",
 "promoter_shareholding_post_issue": "80.66%",
 "promoter_shareholding_pre_issue": "100%",
 "prospectus_drhp": "https://nsearchives.nseindia.com/corporate/Registration_29092025224924_LalbabaEngineeringLimitedDRHP.pdf",
@@ -61662,59 +61300,6 @@ null,
 "company_name": "Bombay Coated & Special Steels Ltd.",
 "face_value": 10,
 "final_prospectus": "https://www.bseindia.com/corporates/download/365421/IPO%20BasisOfAllotment/Prospectus_BCSSL_20261103160208.pdf",
-"financials": {
-"basis": "Restated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-526.11,
-571.47,
-458.21,
-350.21
-],
-"EBITDA": [
-32.17,
-86.09,
-74.09,
-49.17
-],
-"NET Worth": [
-136.62,
-121.58,
-83.05,
-54.36
-],
-"Profit After Tax": [
-15.08,
-30.54,
-28.67,
-21.14
-],
-"Reserves and Surplus": [
-96.12,
-81.08,
-73.15,
-44.46
-],
-"Total Borrowing": [
-273.69,
-338.45,
-276.96,
-234.16
-],
-"Total Income": [
-397.55,
-1269.83,
-1058.65,
-765.41
-]
-}
-},
 "id": 2671,
 "il_bse_script_code": 545018,
 "il_ipo_listing_date": "November 5, 2026",
@@ -63293,64 +62878,17 @@ null,
 "2774": {
 "company_name": "Integris Medtech Ltd.",
 "face_value": 1,
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-4182.04,
-4196.89,
-3641.34,
-2989.2
-],
-"EBITDA": [
-124.08,
-412.38,
-309.4,
-190.45
-],
-"NET Worth": [
-3836.3,
-3789.75,
-2752.52,
-2681.02
-],
-"Profit After Tax": [
-43.9,
-291.65,
-70.68,
--4.88
-],
-"Reserves and Surplus": [
-2289.44,
-2262.72,
-1150.74,
-1135.71
-],
-"Total Borrowing": [
-831.14,
-832.46,
-1729.46,
-813.1
-],
-"Total Income": [
-744.03,
-2656.76,
-1959.58,
-1582.26
-]
-}
-},
+"final_prospectus": "https://www.sebi.gov.in/filings/public-issues/dec-2026/integris-medtech-limited-prospectus_106166.html",
 "id": 2774,
+"il_bse_script_code": 545050,
+"il_ipo_listing_date": "December 11, 2026",
+"il_isin": "INE05GT01023",
+"il_nse_script_symbol": "INTEGRIS",
 "ipo_industry": "148",
 "issue_category": "Mainline",
 "issue_close_date": "December 8, 2026",
 "issue_open_date": "December 4, 2026",
+"issue_price_final": 473,
 "issue_price_lower": 450,
 "issue_price_upper": 473,
 "issue_process_type": "BB",
@@ -63376,8 +62914,8 @@ null,
 "pe_ratio": 17.57,
 "post_pe_ratio": 32.6,
 "price_to_book_value": "1.30",
-"promoter_shareholding_post_issue": "66.28%",
-"promoter_shareholding_pre_issue": "83.24%",
+"promoter_shareholding_post_issue": "66.81%",
+"promoter_shareholding_pre_issue": "83.5%",
 "prospectus_drhp": "https://www.sebi.gov.in/filings/public-issues/oct-2025/integris-medtech-limited_97425.html",
 "prospectus_rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/integris-medtech-limited-rhp_98912.html",
 "shares_offered_anchor_investor": 10585015,
@@ -63387,14 +62925,14 @@ null,
 "shares_offered_nii": 3528338,
 "shares_offered_nii_percentage_temp": "Not more than 15% of the Offer",
 "shares_offered_others": 0,
-"shares_offered_qib": 7056676,
-"shares_offered_qib_ex_anchor": 7056676,
+"shares_offered_qib": 7056677,
+"shares_offered_qib_ex_anchor": 7056677,
 "shares_offered_qib_percentage_temp": "Not less than 75% of the Offer",
-"shares_offered_qib_with_anchor": 17641691,
+"shares_offered_qib_with_anchor": 17641692,
 "shares_offered_rii": 2352225,
 "shares_offered_rii_percentage_temp": "Not more than 10% of the Offer",
 "shares_offered_small_nii": 1176112,
-"shares_offered_total": 23522254,
+"shares_offered_total": 23522255,
 "total_shareholding_post_issue": 121023038,
 "total_shareholding_pre_issue": 108338049
 },
@@ -63570,6 +63108,51 @@ null,
 "shares_offered_total": 7700000,
 "total_shareholding_post_issue": 15827556,
 "total_shareholding_pre_issue": 8127556
+},
+"2786": {
+"company_name": "Anjali Labtech Ltd.",
+"face_value": "[.]",
+"id": 2786,
+"ipo_industry": "53",
+"issue_category": "Mainline",
+"issue_close_date": "December 22, 2026",
+"issue_open_date": "December 18, 2026",
+"issue_process_type": "BB",
+"issue_size_fresh_in_shares": 0,
+"issue_size_in_amt": "12250000000.00",
+"issue_size_in_shares": 0,
+"issue_size_ofs_in_shares": 0,
+"kpi_as_of_date": "2026-03-31",
+"kpi_debt_equity": "0.27",
+"kpi_ebitda": "42.93%",
+"kpi_eps": "13.39",
+"kpi_pat_margin": "32.18%",
+"kpi_roce": "46.23%",
+"kpi_roe": "47.99%",
+"kpi_ronw": "48.01%",
+"latest_fy_dt": "March 31, 2026",
+"listing_day_closing_price": "$NaN",
+"market_cap": "To be declared",
+"nav": "34.60",
+"promoter_shareholding_pre_issue": "99.53%",
+"prospectus_drhp": "https://www.bseindia.com/corporates/download/318848/IPO%20Prior/AnjaliUpdatedDraftRedHerringProspectusI_20261002123938.pdf",
+"shares_offered_anchor_investor": 0,
+"shares_offered_big_nii": 0,
+"shares_offered_emp": 0,
+"shares_offered_market_maker": 0,
+"shares_offered_nii": 0,
+"shares_offered_nii_percentage_temp": "Not less than 15% of the Offer",
+"shares_offered_others": 0,
+"shares_offered_qib": 0,
+"shares_offered_qib_ex_anchor": 0,
+"shares_offered_qib_percentage_temp": "Not more than 50% of the Offe",
+"shares_offered_qib_with_anchor": 0,
+"shares_offered_rii": 0,
+"shares_offered_rii_percentage_temp": "Not less than 35% of the Offer",
+"shares_offered_small_nii": 0,
+"shares_offered_total": 0,
+"total_shareholding_post_issue": 0,
+"total_shareholding_pre_issue": 150000000
 },
 "2787": {
 "company_name": "Rays of Belief Ltd.",
@@ -63822,59 +63405,6 @@ null
 "2797": {
 "company_name": "InCred Holdings Ltd.",
 "face_value": 10,
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Sep 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-19272.55,
-15720.14,
-12500.53,
-8767.62
-],
-"EBITDA": [
-1024.69,
-1536.91,
-1152.89,
-871.5
-],
-"NET Worth": [
-4705.97,
-4348.98,
-3803.27,
-3386.77
-],
-"Profit After Tax": [
-320.5,
-415.73,
-373.15,
-309.04
-],
-"Reserves and Surplus": [
-4048.69,
-3693.04,
-3155.75,
-2744.96
-],
-"Total Borrowing": [
-14114.93,
-10768.13,
-8358.51,
-5017.15
-],
-"Total Income": [
-1612.99,
-2572.72,
-1893.77,
-1296.13
-]
-}
-},
 "id": 2797,
 "ipo_industry": "127",
 "issue_category": "Mainline",
@@ -63928,59 +63458,6 @@ null
 "2799": {
 "company_name": "Milestone Gears Ltd.",
 "face_value": 2,
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-821.78,
-787.87,
-617.67,
-521.61
-],
-"EBITDA": [
-50.23,
-138.96,
-96.31,
-70.56
-],
-"NET Worth": [
-176.84,
-160.21,
-126.26,
-104.1
-],
-"Profit After Tax": [
-16.6,
-33.51,
-22.06,
-6.72
-],
-"Reserves and Surplus": [
-158.84,
-142.21,
-123.26,
-101.1
-],
-"Total Borrowing": [
-473.68,
-441.8,
-372.76,
-315.25
-],
-"Total Income": [
-231.19,
-734.14,
-546.89,
-535.99
-]
-}
-},
 "id": 2799,
 "ipo_industry": "45",
 "issue_category": "Mainline",
@@ -64614,73 +64091,23 @@ null
 "2811": {
 "company_name": "Travelstack Tech Ltd.",
 "face_value": 1,
-"financials": {
-"basis": "Restated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-345.71,
-322.23,
-220.79,
-199.09
-],
-"EBITDA": [
-6.31,
-17.64,
-3.35,
--109.87
-],
-"NET Worth": [
-198.23,
-193.45,
-130.74,
--572.81
-],
-"Profit After Tax": [
-2.97,
-43.16,
--6.27,
--114.07
-],
-"Reserves and Surplus": [
-187.78,
-183.0,
-123.4,
--573.82
-],
-"Total Borrowing": [
-98.56,
-80.03,
-41.46,
-715.5
-],
-"Total Income": [
-236.07,
-975.07,
-725.22,
-559.08
-]
-}
-},
 "id": 2811,
 "il_bse_script_code": 545051,
+"il_ipo_listing_date": "December 11, 2026",
 "il_isin": "INE077301021",
+"il_nse_script_symbol": "TRAVELPLUS",
 "ipo_industry": "84",
 "issue_category": "Mainline",
 "issue_close_date": "December 8, 2026",
 "issue_open_date": "December 4, 2026",
+"issue_price_final": 175,
 "issue_price_lower": 166,
 "issue_price_upper": 175,
 "issue_process_type": "BB",
-"issue_size_fresh_in_shares": 11428571,
-"issue_size_in_amt": "6626516225.00",
-"issue_size_in_shares": 37865807,
-"issue_size_ofs_in_shares": 26437236,
+"issue_size_fresh_in_shares": 11354706,
+"issue_size_in_amt": "6463678900.00",
+"issue_size_in_shares": 36935308,
+"issue_size_ofs_in_shares": 25580602,
 "kpi_as_of_date": "2026-03-31",
 "kpi_debt_equity": "0.46",
 "kpi_ebitda": "3.19%",
@@ -64692,92 +64119,39 @@ null
 "kpi_ronw": "26.63%",
 "latest_fy_dt": "March 31, 2026",
 "listing_day_closing_price": "$NaN",
-"market_cap": "₹2,755.34 Cr",
+"market_cap": "₹2,754.04 Cr",
 "market_cap_pre": "2555.34",
 "market_lot_size": 85,
 "nav": "13.16",
 "pe_ratio": 59.12,
 "post_pe_ratio": 233.33,
 "price_to_book_value": "13.30",
-"promoter_shareholding_post_issue": "18.10%",
+"promoter_shareholding_post_issue": "18.29%",
 "promoter_shareholding_pre_issue": "25.48%",
 "prospectus_drhp": "https://nsearchives.nseindia.com/corporate/Registration_18122025070701_TravelstackTechLimitedDRHP.pdf",
 "prospectus_rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html",
 "shares_offered_anchor_investor": 17039613,
-"shares_offered_big_nii": 3786581,
+"shares_offered_big_nii": 3700917,
 "shares_offered_emp": 0,
 "shares_offered_market_maker": 0,
-"shares_offered_nii": 5679871,
+"shares_offered_nii": 5551375,
 "shares_offered_nii_percentage_temp": "Not more than 15% of the Net Offer",
 "shares_offered_others": 0,
-"shares_offered_qib": 11359743,
-"shares_offered_qib_ex_anchor": 11359743,
+"shares_offered_qib": 10717267,
+"shares_offered_qib_ex_anchor": 10717267,
 "shares_offered_qib_percentage_temp": "Not less than 75% of the Net Offer",
-"shares_offered_qib_with_anchor": 28399356,
-"shares_offered_rii": 3786581,
+"shares_offered_qib_with_anchor": 27756880,
+"shares_offered_rii": 3700918,
 "shares_offered_rii_percentage_temp": "Not more than 10% of the Net Offer",
-"shares_offered_small_nii": 1893290,
-"shares_offered_total": 37865808,
-"total_shareholding_post_issue": 157447746,
+"shares_offered_small_nii": 1850458,
+"shares_offered_total": 37009173,
+"total_shareholding_post_issue": 157373881,
 "total_shareholding_pre_issue": 146019175
 },
 "2813": {
 "company_name": "Crystal Crop Protection Ltd.",
 "face_value": 10,
 "final_prospectus": "https://www.sebi.gov.in/filings/public-issues/nov-2026/crystal-crop-protection-limited-prospectus_105852.html",
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-4498.27,
-3927.24,
-3538.43,
-2541.92
-],
-"EBITDA": [
-241.78,
-456.23,
-315.28,
-209.06
-],
-"NET Worth": [
-null,
-2039.76,
-1600.1,
-1488.39
-],
-"Profit After Tax": [
-135.78,
-144.91,
-118.39,
-87.24
-],
-"Reserves and Surplus": [
-1524.85,
-1386.12,
-1296.9,
-1197.23
-],
-"Total Borrowing": [
-952.02,
-820.04,
-947.02,
-577.29
-],
-"Total Income": [
-1209.21,
-3180.98,
-2731.94,
-2271.71
-]
-}
-},
 "id": 2813,
 "il_bse_script_code": 545031,
 "il_ipo_listing_date": "November 26, 2026",
@@ -65381,59 +64755,6 @@ null,
 "2833": {
 "company_name": "Mehta Hitech Industries Ltd.",
 "face_value": 10,
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-226.0,
-199.9,
-141.95,
-111.88
-],
-"EBITDA": [
-6.06,
-19.89,
-29.56,
-15.33
-],
-"NET Worth": [
-72.98,
-68.98,
-41.35,
-22.8
-],
-"Profit After Tax": [
-4.32,
-11.98,
-18.53,
-6.61
-],
-"Reserves and Surplus": [
-55.33,
-51.33,
-24.55,
-21.6
-],
-"Total Borrowing": [
-53.3,
-43.09,
-45.4,
-32.57
-],
-"Total Income": [
-87.53,
-330.27,
-257.52,
-195.58
-]
-}
-},
 "id": 2833,
 "ipo_industry": "162",
 "issue_category": "Mainline",
@@ -65656,59 +64977,6 @@ null,
 "2843": {
 "company_name": "Oravel Stays Ltd.",
 "face_value": 1,
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-20744.02,
-20019.9,
-16695.32,
-6443.47
-],
-"EBITDA": [
-760.45,
-2885.07,
-953.43,
-1279.98
-],
-"NET Worth": [
-6913.85,
-6547.13,
-4763.9,
-1856.55
-],
-"Profit After Tax": [
-353.02,
-994.18,
-244.82,
-229.58
-],
-"Reserves and Surplus": [
-484.24,
--519.05,
--42.14,
--92.66
-],
-"Total Borrowing": [
-7800.73,
-7809.56,
-7144.05,
-3602.97
-],
-"Total Income": [
-2884.34,
-9697.93,
-6325.89,
-5541.59
-]
-}
-},
 "id": 2843,
 "ipo_industry": "80",
 "issue_category": "Mainline",
@@ -65739,21 +65007,21 @@ null,
 "promoter_shareholding_pre_issue": "70.42%",
 "prospectus_drhp": "https://www.sebi.gov.in/filings/public-issues/jun-2026/oravel-stays-limited-udrhp-i_102455.html",
 "prospectus_rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html",
-"shares_offered_anchor_investor": 0,
-"shares_offered_big_nii": 0,
-"shares_offered_emp": 0,
+"shares_offered_anchor_investor": 1159269231,
+"shares_offered_big_nii": 257615384,
+"shares_offered_emp": 833333,
 "shares_offered_market_maker": 0,
-"shares_offered_nii": 0,
+"shares_offered_nii": 386423076,
 "shares_offered_nii_percentage_temp": "Not more than 15% of the Net Offer",
 "shares_offered_others": 0,
-"shares_offered_qib": 0,
-"shares_offered_qib_ex_anchor": 0,
+"shares_offered_qib": 772846153,
+"shares_offered_qib_ex_anchor": 772846153,
 "shares_offered_qib_percentage_temp": "Not less than 75% of the Net Offer",
-"shares_offered_qib_with_anchor": 0,
-"shares_offered_rii": 0,
+"shares_offered_qib_with_anchor": 1932115384,
+"shares_offered_rii": 257615384,
 "shares_offered_rii_percentage_temp": "Not more than 10% of the Net Issue",
-"shares_offered_small_nii": 0,
-"shares_offered_total": 0,
+"shares_offered_small_nii": 128807692,
+"shares_offered_total": 2576987177,
 "total_shareholding_post_issue": 17659262242,
 "total_shareholding_pre_issue": 15082275063
 },
@@ -66294,59 +65562,6 @@ null,
 "company_name": "Bonfiglioli Transmissions Ltd.",
 "face_value": 10,
 "final_prospectus": "https://www.axiscapital.co.in/contents/Bonfiglioli%20Transmissions%20Limited-%20-%20Prospectus-1792580424.pdf",
-"financials": {
-"basis": "Restated",
-"periods": [
-"30 Jun 2026",
-"31 Dec 2025",
-"31 Dec 2024",
-"31 Dec 2023"
-],
-"rows": {
-"Assets": [
-1495.82,
-1439.46,
-1299.08,
-1414.72
-],
-"EBITDA": [
-223.87,
-370.77,
-295.07,
-243.89
-],
-"NET Worth": [
-1034.27,
-975.25,
-860.95,
-801.36
-],
-"Profit After Tax": [
-148.58,
-237.87,
-195.16,
-148.49
-],
-"Reserves and Surplus": [
-846.27,
-867.66,
-735.62,
-670.24
-],
-"Total Borrowing": [
-null,
-null,
-null,
-110.79
-],
-"Total Income": [
-1139.17,
-2023.59,
-1861.16,
-1701.8
-]
-}
-},
 "id": 2861,
 "il_bse_script_code": 544996,
 "il_ipo_listing_date": "October 23, 2026",
@@ -71696,46 +70911,6 @@ null
 "company_name": "Monomark Engineering (India) Ltd.",
 "face_value": 10,
 "final_prospectus": "https://www.holaniconsultants.co.in/download/ipo/Monomark%20Engineering%20(India)%20Limited%20Prospectus.pdf",
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-342.19,
-293.52,
-240.81
-],
-"EBITDA": [
-48.74,
-39.26,
-31.89
-],
-"NET Worth": [
-116.74,
-73.26,
-60.11
-],
-"Profit After Tax": [
-25.9,
-18.21,
-14.83
-],
-"Total Borrowing": [
-87.34,
-84.77,
-80.16
-],
-"Total Income": [
-564.74,
-477.29,
-392.14
-]
-}
-},
 "id": 2972,
 "il_bse_script_code": 545045,
 "il_ipo_listing_date": "December 9, 2026",
@@ -71928,60 +71103,10 @@ null
 "2975": {
 "company_name": "Gujarat Victory Forging Ltd.",
 "face_value": 10,
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-326.12,
-322.31,
-251.36,
-181.27
-],
-"EBITDA": [
-19.93,
-55.3,
-28.38,
-15.34
-],
-"NET Worth": [
-148.95,
-134.25,
-87.01,
-64.32
-],
-"Profit After Tax": [
-15.22,
-49.92,
-20.38,
-9.31
-],
-"Reserves and Surplus": [
-84.45,
-69.23,
-86.68,
-64.08
-],
-"Total Borrowing": [
-39.39,
-40.86,
-26.73,
-25.5
-],
-"Total Income": [
-287.82,
-834.1,
-614.11,
-515.46
-]
-}
-},
+"final_prospectus": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-prospectus_106154.html",
 "id": 2975,
+"il_bse_script_code": 545052,
+"il_isin": "INE2CH301028",
 "ipo_industry": "32",
 "issue_category": "Mainline",
 "issue_close_date": "December 9, 2026",
@@ -78063,67 +77188,6 @@ null,
 "company_name": "Zetwerk Manufacturing Businesses Ltd.",
 "face_value": 1,
 "final_prospectus": "https://ir.zetwerk.com/wp-content/uploads/Zetwerk-Manufacturing-Businesses-Limited-Prospectus-Final.pdf",
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"30 Jun 2025",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-12016.09,
-13384.63,
-9083.09,
-10355.43,
-10330.85
-],
-"EBITDA": [
-103.16,
-421.34,
-31.11,
-322.59,
-97.03
-],
-"NET Worth": [
-4094.13,
-4813.72,
-3905.13,
-4453.76,
-4062.46
-],
-"Profit After Tax": [
--732.98,
--1606.17,
--1368.47,
--370.71,
--917.95
-],
-"Reserves and Surplus": [
--771.23,
--15.96,
-3803.94,
-4355.22,
-4025.0
-],
-"Total Borrowing": [
-1942.19,
-1936.16,
-1707.21,
-1746.55,
-1232.1
-],
-"Total Income": [
-4195.7,
-16100.63,
-2702.1,
-11492.23,
-12523.46
-]
-}
-},
 "id": 3091,
 "il_bse_script_code": 545000,
 "il_ipo_listing_date": "October 23, 2026",
@@ -78194,59 +77258,6 @@ null,
 "company_name": "M.K.Sons Fine Jewels Ltd.",
 "face_value": 10,
 "final_prospectus": "https://www.afsl.co.in/pdfnew/MK_Sons_Fine_Jewels_Limited_Prospectus.pdf",
-"financials": {
-"basis": "Restated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-305.68,
-283.21,
-219.64,
-95.21
-],
-"EBITDA": [
-23.42,
-82.94,
-38.57,
-12.87
-],
-"NET Worth": [
-183.04,
-168.01,
-116.21,
-22.27
-],
-"Profit After Tax": [
-15.02,
-51.8,
-23.26,
-8.17
-],
-"Reserves and Surplus": [
-140.35,
-125.32,
-107.7,
-17.79
-],
-"Total Borrowing": [
-70.52,
-68.44,
-68.93,
-38.64
-],
-"Total Income": [
-101.45,
-538.86,
-351.32,
-217.4
-]
-}
-},
 "id": 3100,
 "il_bse_script_code": 545017,
 "il_ipo_listing_date": "November 4, 2026",
@@ -78421,59 +77432,6 @@ null,
 "company_name": "Matangi Rubber Ltd.",
 "face_value": 10,
 "final_prospectus": "https://www.sarthi.in/wp-content/uploads/2026/12/Matangi_Prospectus.pdf",
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-289.23,
-276.89,
-206.11,
-120.12
-],
-"EBITDA": [
-10.71,
-35.06,
-30.89,
-10.38
-],
-"NET Worth": [
-134.12,
-127.75,
-85.16,
-40.2
-],
-"Profit After Tax": [
-6.42,
-22.33,
-20.03,
-4.81
-],
-"Reserves and Surplus": [
-111.27,
-116.32,
-81.73,
-37.48
-],
-"Total Borrowing": [
-106.98,
-108.91,
-93.68,
-61.86
-],
-"Total Income": [
-47.93,
-132.22,
-106.3,
-91.26
-]
-}
-},
 "id": 3136,
 "il_bse_script_code": 545038,
 "il_ipo_listing_date": "December 8, 2026",
@@ -78758,59 +77716,6 @@ null,
 "company_name": "Jio Platforms Ltd.",
 "face_value": 10,
 "final_prospectus": "https://www.sebi.gov.in/filings/public-issues/oct-2026/jio-platforms-ltd-prospectus_105427.html",
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-622905.3,
-615594.0,
-581233.8,
-539580.4
-],
-"EBITDA": [
-20864.5,
-76255.4,
-64170.0,
-54958.7
-],
-"NET Worth": [
-341778.5,
-334013.4,
-304022.4,
-277866.1
-],
-"Profit After Tax": [
-7764.1,
-30052.7,
-26120.3,
-21434.0
-],
-"Reserves and Surplus": [
-332839.5,
-325074.4,
-295083.4,
-268927.1
-],
-"Total Borrowing": [
-61372.2,
-70781.0,
-73060.3,
-54348.9
-],
-"Total Income": [
-40197.9,
-149759.1,
-129333.0,
-110175.4
-]
-}
-},
 "id": 3152,
 "il_bse_script_code": 545004,
 "il_ipo_listing_date": "October 28, 2026",
@@ -78929,59 +77834,6 @@ null,
 "3164": {
 "company_name": "Social Worth Technologies Ltd.",
 "face_value": 5,
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Sep 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-7189.54,
-6080.74,
-3769.36,
-2625.77
-],
-"EBITDA": [
-521.35,
-647.78,
-357.09,
-265.89
-],
-"NET Worth": [
-2523.99,
-2185.81,
-1705.96,
-1038.36
-],
-"Profit After Tax": [
-224.59,
-257.47,
-113.73,
-101.25
-],
-"Reserves and Surplus": [
-1744.47,
-1422.0,
-1156.51,
-1035.68
-],
-"Total Borrowing": [
-4258.12,
-3553.37,
-1872.75,
-1434.45
-],
-"Total Income": [
-1116.34,
-1601.47,
-1224.86,
-780.09
-]
-}
-},
 "id": 3164,
 "ipo_industry": "126",
 "issue_category": "Mainline",
@@ -79086,69 +77938,21 @@ null,
 "company_name": "TMC Transformers (India) Ltd.",
 "face_value": 10,
 "final_prospectus": "https://intensivefiscal.com/documents/TMC-Transformers-India-Limited-Prospectus.pdf",
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-496.81,
-395.2,
-172.12,
-94.52
-],
-"EBITDA": [
-47.66,
-133.05,
-66.69,
-22.39
-],
-"NET Worth": [
-289.51,
-205.33,
-102.04,
-55.42
-],
-"Profit After Tax": [
--6.36,
-95.71,
-46.65,
-15.1
-],
-"Reserves and Surplus": [
-153.62,
-178.89,
-75.59,
-28.96
-],
-"Total Borrowing": [
-181.93,
-117.42,
-20.7,
-22.86
-],
-"Total Income": [
-151.59,
-419.65,
-273.16,
-248.0
-]
-}
-},
 "id": 3177,
+"il_bse_script_code": 545049,
+"il_ipo_listing_date": "December 11, 2026",
+"il_isin": "INE1EKW01013",
+"il_nse_script_symbol": "TMCINDIA",
 "ipo_industry": "158",
 "issue_category": "Mainline",
 "issue_close_date": "December 8, 2026",
 "issue_open_date": "December 4, 2026",
+"issue_price_final": 642,
 "issue_price_lower": 611,
 "issue_price_upper": 642,
 "issue_process_type": "BB",
 "issue_size_fresh_in_shares": 8570248,
-"issue_size_in_amt": "5499999413.00",
+"issue_size_in_amt": "5499999410.97",
 "issue_size_in_shares": 8570248,
 "issue_size_ofs_in_shares": 0,
 "kpi_as_of_date": "2026-03-31",
@@ -79254,59 +78058,6 @@ null,
 "company_name": "Swara Baby Products Ltd.",
 "face_value": 2,
 "final_prospectus": "https://www.sebi.gov.in/filings/public-issues/dec-2026/swara-baby-products-limited-prospectus_91083.html",
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-1437.15,
-1368.2,
-1002.31,
-780.15
-],
-"EBITDA": [
-42.5,
-192.77,
-162.72,
-153.59
-],
-"NET Worth": [
-570.47,
-553.22,
-399.92,
-319.36
-],
-"Profit After Tax": [
-16.61,
-95.59,
-80.67,
-93.97
-],
-"Reserves and Surplus": [
-521.62,
-504.58,
-367.25,
-286.58
-],
-"Total Borrowing": [
-443.84,
-443.06,
-354.82,
-260.08
-],
-"Total Income": [
-334.83,
-1212.44,
-959.67,
-766.61
-]
-}
-},
 "id": 3186,
 "il_bse_script_code": 545046,
 "il_ipo_listing_date": "December 9, 2026",
@@ -79645,59 +78396,6 @@ null,
 "company_name": "Encube Ethicals Ltd.",
 "face_value": 1,
 "final_prospectus": "https://www.sebi.gov.in/filings/public-issues/dec-2026/encube-ethicals-limited-prospectus_106128.html",
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Sep 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-3107.9,
-2792.1,
-2300.1,
-1871.8
-],
-"EBITDA": [
-410.5,
-663.3,
-452.1,
-297.6
-],
-"NET Worth": [
-null,
-1953.6,
-1512.8,
-1258.4
-],
-"Profit After Tax": [
-280.3,
-436.7,
-249.6,
-156.1
-],
-"Reserves and Surplus": [
-2151.1,
-1915.2,
-1495.2,
-1243.4
-],
-"Total Borrowing": [
-213.2,
-221.7,
-230.5,
-228.1
-],
-"Total Income": [
-1091.9,
-1911.8,
-1369.0,
-1098.2
-]
-}
-},
 "id": 3211,
 "il_bse_script_code": 545047,
 "il_ipo_listing_date": "December 10, 2026",
@@ -79725,8 +78423,22 @@ null,
 "kpi_roe": "25.65%",
 "kpi_ronw": "25.21%",
 "latest_fy_dt": "March 31, 2026",
-"listing_day_closing_price": "$NaN",
-"market_cap": "₹20,033.65 Cr",
+"listing_day": {
+"BSE": {
+"close": 996.15,
+"high": 1027.15,
+"low": 907.3,
+"open": 950.0
+},
+"NSE": {
+"close": 996.75,
+"high": 1026.8,
+"low": 908.0,
+"open": 945.0
+}
+},
+"listing_day_closing_price": 996.15,
+"market_cap": "₹30,375.23 Cr",
 "market_cap_pre": "20033.65",
 "market_lot_size": 22,
 "nav": "64.29",
@@ -79759,59 +78471,6 @@ null,
 "company_name": "Tonbo Imaging India Ltd.",
 "face_value": 2,
 "final_prospectus": "https://www.sebi.gov.in/filings/public-issues/oct-2026/tonbo-imaging-india-limited-prospectus_105341.html",
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"30 Jun 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-782.87,
-782.5,
-726.36,
-574.68
-],
-"EBITDA": [
--13.04,
-104.62,
-139.06,
-112.32
-],
-"NET Worth": [
-538.54,
-553.16,
-490.14,
-230.13
-],
-"Profit After Tax": [
--17.74,
-50.88,
-72.76,
-68.54
-],
-"Reserves and Surplus": [
-527.08,
-541.7,
-489.41,
-168.99
-],
-"Total Borrowing": [
-129.72,
-116.06,
-78.14,
-96.36
-],
-"Total Income": [
-37.32,
-369.94,
-474.39,
-431.9
-]
-}
-},
 "id": 3215,
 "il_bse_script_code": 544999,
 "il_ipo_listing_date": "October 23, 2026",
@@ -79939,69 +78598,37 @@ null,
 "3220": {
 "company_name": "Svatantra Microfin Ltd.",
 "face_value": 10,
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-23837.38,
-15933.83,
-15681.68
-],
-"EBITDA": [
-2132.63,
-1852.65,
-1436.31
-],
-"NET Worth": [
-4738.01,
-3569.72,
-2369.81
-],
-"Profit After Tax": [
-649.4,
-445.38,
-345.14
-],
-"Reserves and Surplus": [
-3932.31,
-2862.31,
-846.83
-],
-"Total Borrowing": [
-18613.26,
-11988.37,
-12917.28
-],
-"Total Income": [
-4188.84,
-3494.01,
-2465.2
-]
-}
-},
 "id": 3220,
 "ipo_industry": "129",
 "issue_category": "Mainline",
+"issue_close_date": "December 18, 2026",
+"issue_open_date": "December 16, 2026",
+"issue_price_lower": 104,
+"issue_price_upper": 110,
 "issue_process_type": "BB",
-"issue_size_fresh_in_shares": 0,
-"issue_size_in_amt": "30000000000.00",
-"issue_size_in_shares": 0,
-"issue_size_ofs_in_shares": 0,
+"issue_size_fresh_in_shares": 124200909,
+"issue_size_in_amt": "21162099750.00",
+"issue_size_in_shares": 192382725,
+"issue_size_ofs_in_shares": 68181816,
 "kpi_as_of_date": "2026-03-31",
 "kpi_debt_equity": "3.93",
 "kpi_eps": "8.09",
+"kpi_eps_post": "15.00",
+"kpi_roe": "15.00%",
 "kpi_ronw": "15.63%",
 "latest_fy_dt": "March 31, 2026",
 "listing_day_closing_price": "$NaN",
-"market_cap": "To be declared",
+"market_cap": "₹10,200.05 Cr",
+"market_cap_pre": "8833.84",
+"market_lot_size": 136,
 "nav": "58.82",
+"pe_ratio": 13.6,
+"post_pe_ratio": 7.33,
+"price_to_book_value": "1.87",
+"promoter_shareholding_post_issue": "52.32%",
 "promoter_shareholding_pre_issue": "60.23%",
 "prospectus_drhp": "https://nsearchives.nseindia.com/corporate/Registration_13082026231409_DRHP.pdf",
+"prospectus_rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html",
 "shares_offered_anchor_investor": 0,
 "shares_offered_big_nii": 0,
 "shares_offered_emp": 0,
@@ -80017,57 +78644,12 @@ null,
 "shares_offered_rii_percentage_temp": "Not less than 35% of the Offer",
 "shares_offered_small_nii": 0,
 "shares_offered_total": 0,
-"total_shareholding_post_issue": 0,
+"total_shareholding_post_issue": 927277603,
 "total_shareholding_pre_issue": 803076694
 },
 "3227": {
 "company_name": "Atomberg Technologies Ltd.",
 "face_value": 10,
-"financials": {
-"basis": "Restated Consolidated",
-"periods": [
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-1194.64,
-951.13,
-844.97
-],
-"EBITDA": [
--33.0,
--20.79,
--132.33
-],
-"NET Worth": [
-222.04,
-107.91,
-201.44
-],
-"Profit After Tax": [
--148.88,
--117.41,
--199.08
-],
-"Reserves and Surplus": [
-204.47,
-90.45,
-183.97
-],
-"Total Borrowing": [
-257.53,
-176.31,
-159.6
-],
-"Total Income": [
-1324.03,
-1000.65,
-825.93
-]
-}
-},
 "id": 3227,
 "ipo_industry": "49",
 "issue_category": "Mainline",
@@ -80098,21 +78680,21 @@ null,
 "promoter_shareholding_pre_issue": "27.55%",
 "prospectus_drhp": "https://nsearchives.nseindia.com/corporate/Registration_21082026022516_2DRHP.pdf",
 "prospectus_rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html",
-"shares_offered_anchor_investor": 0,
-"shares_offered_big_nii": 0,
-"shares_offered_emp": 0,
+"shares_offered_anchor_investor": 46961517,
+"shares_offered_big_nii": 10435124,
+"shares_offered_emp": 338983,
 "shares_offered_market_maker": 0,
-"shares_offered_nii": 0,
+"shares_offered_nii": 15652686,
 "shares_offered_nii_percentage_temp": "Not more than 15% of the Net Offer",
 "shares_offered_others": 0,
-"shares_offered_qib": 0,
-"shares_offered_qib_ex_anchor": 0,
+"shares_offered_qib": 21301913,
+"shares_offered_qib_ex_anchor": 21301913,
 "shares_offered_qib_percentage_temp": "Not less than 75% of the Net Offer",
-"shares_offered_qib_with_anchor": 0,
-"shares_offered_rii": 0,
+"shares_offered_qib_with_anchor": 68263430,
+"shares_offered_rii": 10435124,
 "shares_offered_rii_percentage_temp": "Not more than 10% of the Net Issue",
-"shares_offered_small_nii": 0,
-"shares_offered_total": 0,
+"shares_offered_small_nii": 5217562,
+"shares_offered_total": 94690223,
 "total_shareholding_post_issue": 548715947,
 "total_shareholding_pre_issue": 515251381
 },
@@ -80228,59 +78810,6 @@ null,
 "company_name": "Mahanadi Coalfields Ltd.",
 "face_value": 2,
 "final_prospectus": "https://www.sebi.gov.in/filings/public-issues/nov-2026/mahanadi-coalfields-ltd-prospectus_105841.html",
-"financials": {
-"basis": "Restated",
-"periods": [
-"30 Sep 2026",
-"31 Mar 2026",
-"31 Mar 2025",
-"31 Mar 2024"
-],
-"rows": {
-"Assets": [
-57711.68,
-55358.27,
-53590.53,
-50687.79
-],
-"EBITDA": [
-7463.98,
-16084.93,
-15331.11,
-16636.91
-],
-"NET Worth": [
-22399.8,
-21371.23,
-18343.49,
-16119.91
-],
-"Profit After Tax": [
-4880.66,
-10698.12,
-10825.12,
-11841.55
-],
-"Reserves and Surplus": [
-20945.38,
-19932.31,
-16873.51,
-14700.91
-],
-"Total Borrowing": [
-2.76,
-3.16,
-3.35,
-3.95
-],
-"Total Income": [
-17107.83,
-33899.28,
-33028.65,
-33590.34
-]
-}
-},
 "id": 3247,
 "il_bse_script_code": 545032,
 "il_ipo_listing_date": "November 27, 2026",

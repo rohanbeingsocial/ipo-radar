@@ -299,9 +299,9 @@ cg_ipo_id,ig_name,listing_date,gmp,offer,est_price,ig_updated
 1654,Juniper Hotels,2024-02-28,0.0,360.0,360.0,28-Feb-2024 09:30:00 AM
 1646,Vibhor Steel Tubes,2024-02-20,140.0,151.0,291.0,20-Feb-2024 09:31:02 AM
 1643,Entero Healthcare Solutions,2024-02-16,2.0,1258.0,1260.0,16-Feb-2024 09:25:59 AM
-1634,Rashi Peripherals,2024-02-14,34.0,311.0,345.0,14-Feb-2024 09:32:03 AM
-1641,Capital Small Finance Bank,2024-02-14,0.0,468.0,468.0,14-Feb-2024 09:25:03 AM
 1640,Jana Small Finance Bank,2024-02-14,16.0,414.0,430.0,14-Feb-2024 09:24:03 AM
+1641,Capital Small Finance Bank,2024-02-14,0.0,468.0,468.0,14-Feb-2024 09:25:03 AM
+1634,Rashi Peripherals,2024-02-14,34.0,311.0,345.0,14-Feb-2024 09:32:03 AM
 1635,Apeejay Surrendra Park,2024-02-12,38.0,155.0,193.0,12-Feb-2024 09:29:00 AM
 1632,BLS E-Services,2024-02-06,155.0,135.0,290.0,6-Feb-2024 09:27:06 AM
 1616,Nova Agri Tech,2024-01-31,13.0,41.0,54.0,31-Jan-2024 09:27:00 AM
@@ -419,8 +419,8 @@ cg_ipo_id,ig_name,listing_date,gmp,offer,est_price,ig_updated
 1178,Latent View Analytics,2021-11-23,265.0,197.0,462.0,23-Nov-2021 09:01:22 AM
 1177,Sapphire Foods,2021-11-18,130.0,1180.0,1310.0,18-Nov-2021 09:00:06 AM
 1128,Paytm,2021-11-18,-30.0,2150.0,2120.0,18-Nov-2021 08:59:49 AM
-1175,Sigachi Industries,2021-11-15,225.0,163.0,388.0,15-Nov-2021 08:59:46 AM
 1168,SJS Enterprises,2021-11-15,70.0,542.0,612.0,15-Nov-2021 08:59:57 AM
+1175,Sigachi Industries,2021-11-15,225.0,163.0,388.0,15-Nov-2021 08:59:46 AM
 1166,Fino Payments Bank,2021-11-12,0.0,577.0,,27-Oct-2025 06:03:36 PM
 1151,Aditya Birla AMC,2021-10-11,35.0,712.0,747.0,11-Oct-2021 09:49:07 AM
 1153,Paras Defence,2021-10-01,220.0,175.0,395.0,1-Oct-2021 10:18:39 AM
@@ -431,10 +431,10 @@ cg_ipo_id,ig_name,listing_date,gmp,offer,est_price,ig_updated
 1140,Aptus Value Housing Finance,2021-08-24,-12.0,353.0,341.0,24-Aug-2021 10:19:33 AM
 1133,Nuvoco Vistas Corporation,2021-08-23,-12.0,570.0,558.0,23-Aug-2021 08:40:42 PM
 1137,CarTrade Tech,2021-08-20,140.0,1618.0,1758.0,20-Aug-2021 10:12:37 AM
-1136,Devyani International,2021-08-16,59.0,90.0,149.0,16-Aug-2021 08:51:03 AM
-1138,Krsnaa Diagnostics,2021-08-16,222.0,954.0,1176.0,16-Aug-2021 08:49:29 AM
 1134,Exxaro Tiles,2021-08-16,5.0,120.0,125.0,16-Aug-2021 08:46:55 AM
 1135,Windlas Biotech,2021-08-16,80.0,460.0,540.0,16-Aug-2021 08:49:04 AM
+1138,Krsnaa Diagnostics,2021-08-16,222.0,954.0,1176.0,16-Aug-2021 08:49:29 AM
+1136,Devyani International,2021-08-16,59.0,90.0,149.0,16-Aug-2021 08:51:03 AM
 1129,Rolex Rings,2021-08-09,455.0,900.0,1355.0,8-Aug-2021 10:57:26 AM
 1124,Glenmark Life Sciences,2021-08-06,82.0,720.0,802.0,6-Aug-2021 10:35:03 AM
 1127,Tatva Chintan Pharma,2021-07-29,1110.0,1083.0,2193.0,29-Jul-2021 10:33:55 AM
@@ -449,8 +449,8 @@ cg_ipo_id,ig_name,listing_date,gmp,offer,est_price,ig_updated
 1107,Lodha Developers,2021-04-19,0.0,486.0,,27-Oct-2025 06:03:36 PM
 1102,Barbeque Nation,2021-04-07,0.0,500.0,,27-Oct-2025 06:03:36 PM
 1092,Nazara Technologies,2021-03-30,740.0,1101.0,1841.0,25-Mar-2021 10:49:27 AM
-1099,Suryoday Small Finance Bank,2021-03-26,-10.0,305.0,295.0,25-Mar-2021 10:49:49 AM
 1098,Kalyan Jewellers,2021-03-26,-5.0,87.0,82.0,25-Mar-2021 10:51:33 AM
+1099,Suryoday Small Finance Bank,2021-03-26,-10.0,305.0,295.0,25-Mar-2021 10:49:49 AM
 1095,Craftsman Automation,2021-03-25,30.0,1490.0,1520.0,25-Mar-2021 10:47:39 AM
 1096,Laxmi Organic,2021-03-25,40.0,130.0,170.0,25-Mar-2021 10:47:53 AM
 1097,Anupam Rasayan,2021-03-24,60.0,555.0,615.0,24-Mar-2021 10:14:31 AM

@@ -1,6 +1,13 @@
 {
+ "2649": {
+  "at": "2026-12-12",
+  "error": "RuntimeError: bad pdf download",
+  "urls": [
+   "https://cdn1.simplotel.com/generic_uploads/production/BXjNO7Xz/hotel_polo_towers_limited_red_herring_prospectus.pdf"
+  ]
+ },
  "301": {
-  "at": "2026-12-05",
+  "at": "2026-12-12",
   "error": "RuntimeError: no pdf link",
   "urls": [
    "http://www.cmlinks.com/pub/dp/dp40437.pdf "
@@ -11,6 +18,13 @@
   "error": "RuntimeError: bad pdf download",
   "urls": [
    "https://investor-relation-content.fibe.in/Investor-disclosures/Offer%20Related/Social%20Worth%20Technologies%20Limited%20-%20RHP.pdf"
+  ]
+ },
+ "3190": {
+  "at": "2026-12-12",
+  "error": "RuntimeError: bad pdf download",
+  "urls": [
+   "https://investmentbank.kotak.com//kib-cms/sites/default/files/offer-documets/Carlsberg%20India%20Limited%20-%20RHP.pdf"
   ]
  }
 }

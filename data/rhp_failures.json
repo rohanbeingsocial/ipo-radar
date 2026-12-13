@@ -13,13 +13,6 @@
    "http://www.cmlinks.com/pub/dp/dp40437.pdf "
   ]
  },
- "3164": {
-  "at": "2026-12-06",
-  "error": "RuntimeError: bad pdf download",
-  "urls": [
-   "https://investor-relation-content.fibe.in/Investor-disclosures/Offer%20Related/Social%20Worth%20Technologies%20Limited%20-%20RHP.pdf"
-  ]
- },
  "3190": {
   "at": "2026-12-12",
   "error": "RuntimeError: bad pdf download",

@@ -1,5 +1,8 @@
 {
- "run_at": "2026-12-13T20:00:11",
- "finished_at": "2026-12-13T20:06:13",
- "warnings": []
+ "run_at": "2026-12-14T20:01:25",
+ "finished_at": "2026-12-14T20:07:51",
+ "warnings": [
+  "3 IPOs from the last 60 days have no RHP report and none was added",
+  "grey-market history failed: TimeoutError: The read operation timed out"
+ ]
 }

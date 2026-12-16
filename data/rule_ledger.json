@@ -9374,7 +9374,8 @@
    "qib": 160.22,
    "retail": 21.09,
    "qib_bar": 5.35,
-   "retail_bar": 2.66
+   "retail_bar": 2.66,
+   "ret_6m_from_listing": 6.3
   },
   {
    "cg_ipo_id": "2670",
@@ -10475,12 +10476,34 @@
    "retail": 0.52,
    "qib_bar": 13.42,
    "retail_bar": 5.77
+  },
+  {
+   "cg_ipo_id": "3220",
+   "company": "Svatantra Microfin IPO O",
+   "opened": "2026-12-16",
+   "recorded_at": "2026-12-16T14:37:44.147524+00:00",
+   "rule_says": "no",
+   "qib": 1.13,
+   "retail": 0.12,
+   "qib_bar": 13.33,
+   "retail_bar": 5.77
+  },
+  {
+   "cg_ipo_id": "2499",
+   "company": "Sillverton Industries IPO O",
+   "opened": "2026-12-16",
+   "recorded_at": "2026-12-16T14:37:44.149113+00:00",
+   "rule_says": "no",
+   "qib": 0.75,
+   "retail": 0.65,
+   "qib_bar": 13.33,
+   "retail_bar": 5.77
   }
  ],
  "scoreboard": {
   "ret_6m_from_listing": {
    "n_rule": 87,
-   "n_rest": 551,
+   "n_rest": 552,
    "rule_median": 9.8,
    "rest_median": -4.7,
    "edge_pp": 14.5,

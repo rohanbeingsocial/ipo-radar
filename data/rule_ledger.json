@@ -10498,6 +10498,50 @@
    "retail": 0.65,
    "qib_bar": 13.33,
    "retail_bar": 5.77
+  },
+  {
+   "cg_ipo_id": "3190",
+   "company": "Carlsberg India IPO O",
+   "opened": "2026-12-17",
+   "recorded_at": "2026-12-17T14:38:04.967779+00:00",
+   "rule_says": "no",
+   "qib": 0.22,
+   "retail": 0.86,
+   "qib_bar": 11.95,
+   "retail_bar": 5.09
+  },
+  {
+   "cg_ipo_id": "3154",
+   "company": "Ujin Pharma IPO O",
+   "opened": "2026-12-17",
+   "recorded_at": "2026-12-17T14:38:04.969409+00:00",
+   "rule_says": "no",
+   "qib": 0.17,
+   "retail": 0.2,
+   "qib_bar": 11.95,
+   "retail_bar": 5.09
+  },
+  {
+   "cg_ipo_id": "2649",
+   "company": "Hotel Polo Towers IPO O",
+   "opened": "2026-12-17",
+   "recorded_at": "2026-12-17T14:38:04.971078+00:00",
+   "rule_says": "no",
+   "qib": 0.0,
+   "retail": 0.04,
+   "qib_bar": 11.95,
+   "retail_bar": 5.09
+  },
+  {
+   "cg_ipo_id": "2643",
+   "company": "Appl Containers IPO O",
+   "opened": "2026-12-17",
+   "recorded_at": "2026-12-17T14:38:04.972743+00:00",
+   "rule_says": "no",
+   "qib": 10.71,
+   "retail": 0.31,
+   "qib_bar": 11.95,
+   "retail_bar": 5.09
   }
  ],
  "scoreboard": {

@@ -10542,6 +10542,17 @@
    "retail": 0.31,
    "qib_bar": 11.95,
    "retail_bar": 5.09
+  },
+  {
+   "cg_ipo_id": "2786",
+   "company": "Anjali Labtech IPO O",
+   "opened": "2026-12-18",
+   "recorded_at": "2026-12-18T14:37:28.467792+00:00",
+   "rule_says": "no",
+   "qib": 0.01,
+   "retail": 3.12,
+   "qib_bar": 7.49,
+   "retail_bar": 4.45
   }
  ],
  "scoreboard": {

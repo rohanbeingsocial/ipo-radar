@@ -65293,7 +65293,7 @@ null
 "il_ipo_listing_date": "December 18, 2026",
 "il_isin": "INE561T01021",
 "il_nse_script_symbol": "PRISMOYO",
-"ipo_industry": "80",
+"ipo_industry": "84",
 "issue_category": "Mainline",
 "issue_close_date": "December 15, 2026",
 "issue_open_date": "December 11, 2026",
@@ -65311,8 +65311,22 @@ null
 "kpi_eps_post": "0.80",
 "kpi_ronw": "15.17%",
 "latest_fy_dt": "March 31, 2026",
-"listing_day_closing_price": "$NaN",
-"market_cap": "₹22,957.04 Cr",
+"listing_day": {
+"BSE": {
+"close": 14.72,
+"high": 16.19,
+"low": 13.49,
+"open": 13.5
+},
+"NSE": {
+"close": 14.68,
+"high": 16.2,
+"low": 13.5,
+"open": 13.5
+}
+},
+"listing_day_closing_price": 14.72,
+"market_cap": "₹25,994.43 Cr",
 "market_cap_pre": "19606.96",
 "market_lot_size": 1153,
 "nav": "4.51",
@@ -79133,7 +79147,7 @@ null,
 "il_ipo_listing_date": "December 18, 2026",
 "il_isin": "INE0PF101013",
 "il_nse_script_symbol": "ATOMBERG",
-"ipo_industry": "49",
+"ipo_industry": "55",
 "issue_category": "Mainline",
 "issue_close_date": "December 15, 2026",
 "issue_open_date": "December 11, 2026",
@@ -79151,8 +79165,22 @@ null,
 "kpi_eps_post": "-2.71",
 "kpi_ronw": "-67.05%",
 "latest_fy_dt": "March 31, 2026",
-"listing_day_closing_price": "$NaN",
-"market_cap": "₹6,968.79 Cr",
+"listing_day": {
+"BSE": {
+"close": 177.95,
+"high": 189.35,
+"low": 164.9,
+"open": 164.9
+},
+"NSE": {
+"close": 178.07,
+"high": 189.3,
+"low": 166.0,
+"open": 166.0
+}
+},
+"listing_day_closing_price": 177.95,
+"market_cap": "₹9,764.54 Cr",
 "market_cap_pre": "6543.69",
 "market_lot_size": 118,
 "nav": "5.21",

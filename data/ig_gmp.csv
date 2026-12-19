@@ -290,8 +290,8 @@ cg_ipo_id,ig_name,listing_date,gmp,offer,est_price,ig_updated
 1738,Kronox Lab Sciences,2024-06-10,28.0,136.0,164.0,10-Jun-2024 10:25:41 AM
 1730,Awfis Space Solutions,2024-05-30,84.0,383.0,467.0,30-May-2024 10:25:42 AM
 1727,Go Digit General Insurance,2024-05-23,4.0,272.0,276.0,23-May-2024 10:25:41 AM
-1717,Aadhar Housing Finance,2024-05-15,43.0,315.0,358.0,15-May-2024 10:25:41 AM
 1716,TBO Tek,2024-05-15,300.0,920.0,1220.0,15-May-2024 10:27:41 AM
+1717,Aadhar Housing Finance,2024-05-15,43.0,315.0,358.0,15-May-2024 10:25:41 AM
 1713,Indegene,2024-05-13,275.0,452.0,727.0,13-May-2024 10:32:41 AM
 1704,JNK India,2024-04-30,135.0,415.0,550.0,30-Apr-2024 10:23:41 AM
 1694,Bharti Hexacom,2024-04-12,140.0,570.0,710.0,12-Apr-2024 10:29:41 AM
@@ -321,9 +321,9 @@ cg_ipo_id,ig_name,listing_date,gmp,offer,est_price,ig_updated
 1597,Azad Engineering,2023-12-28,195.0,524.0,719.0,28-Dec-2023 09:32:49 AM
 1588,RBZ Jewellers,2023-12-27,0.0,100.0,100.0,27-Dec-2023 06:03:11 AM
 1585,Happy Forgings,2023-12-27,235.0,850.0,1085.0,27-Dec-2023 06:03:11 AM
-1587,Motisons Jewellers,2023-12-26,70.0,55.0,125.0,26-Dec-2023 09:26:53 AM
-1582,Muthoot Microfin,2023-12-26,27.0,291.0,318.0,26-Dec-2023 09:27:53 AM
 1589,Suraj Estate Developers,2023-12-26,15.0,360.0,375.0,26-Dec-2023 09:27:53 AM
+1582,Muthoot Microfin,2023-12-26,27.0,291.0,318.0,26-Dec-2023 09:27:53 AM
+1587,Motisons Jewellers,2023-12-26,70.0,55.0,125.0,26-Dec-2023 09:26:53 AM
 1593,Inox India,2023-12-21,440.0,660.0,1100.0,21-Dec-2023 09:32:52 AM
 1581,DOMS,2023-12-20,510.0,790.0,1300.0,20-Dec-2023 09:31:52 AM
 1477,India Shelter Finance Corporation,2023-12-20,157.0,493.0,650.0,20-Dec-2023 09:30:52 AM
@@ -352,8 +352,8 @@ cg_ipo_id,ig_name,listing_date,gmp,offer,est_price,ig_updated
 1496,EMS,2023-09-21,88.0,211.0,299.0,21-Sep-2023 10:23:43 AM
 1503,R R Kabel,2023-09-20,104.0,1035.0,1139.0,20-Sep-2023 10:31:49 AM
 1494,Jupiter Life Line Hospitals,2023-09-18,233.0,735.0,968.0,18-Sep-2023 10:28:48 AM
-1488,Ratnaveer Precision Engineering,2023-09-11,52.0,98.0,150.0,11-Sep-2023 10:31:48 AM
 1490,Rishabh Instruments,2023-09-11,61.0,441.0,502.0,11-Sep-2023 10:28:48 AM
+1488,Ratnaveer Precision Engineering,2023-09-11,52.0,98.0,150.0,11-Sep-2023 10:31:48 AM
 1485,Vishnu Prakash R Punglia,2023-09-05,62.0,99.0,161.0,5-Sep-2023 10:28:47 AM
 1482,Aeroflex Industries,2023-08-31,71.0,108.0,179.0,31-Aug-2023 10:30:48 AM
 1479,Pyramid Technoplast,2023-08-29,22.0,166.0,188.0,29-Aug-2023 10:43:02 AM
@@ -428,8 +428,8 @@ cg_ipo_id,ig_name,listing_date,gmp,offer,est_price,ig_updated
 1178,Latent View Analytics,2021-11-23,265.0,197.0,462.0,23-Nov-2021 09:01:22 AM
 1177,Sapphire Foods,2021-11-18,130.0,1180.0,1310.0,18-Nov-2021 09:00:06 AM
 1128,Paytm,2021-11-18,-30.0,2150.0,2120.0,18-Nov-2021 08:59:49 AM
-1175,Sigachi Industries,2021-11-15,225.0,163.0,388.0,15-Nov-2021 08:59:46 AM
 1168,SJS Enterprises,2021-11-15,70.0,542.0,612.0,15-Nov-2021 08:59:57 AM
+1175,Sigachi Industries,2021-11-15,225.0,163.0,388.0,15-Nov-2021 08:59:46 AM
 1166,Fino Payments Bank,2021-11-12,0.0,577.0,,27-Oct-2025 06:03:36 PM
 1151,Aditya Birla AMC,2021-10-11,35.0,712.0,747.0,11-Oct-2021 09:49:07 AM
 1153,Paras Defence,2021-10-01,220.0,175.0,395.0,1-Oct-2021 10:18:39 AM
@@ -458,8 +458,8 @@ cg_ipo_id,ig_name,listing_date,gmp,offer,est_price,ig_updated
 1107,Lodha Developers,2021-04-19,0.0,486.0,,27-Oct-2025 06:03:36 PM
 1102,Barbeque Nation,2021-04-07,0.0,500.0,,27-Oct-2025 06:03:36 PM
 1092,Nazara Technologies,2021-03-30,740.0,1101.0,1841.0,25-Mar-2021 10:49:27 AM
-1099,Suryoday Small Finance Bank,2021-03-26,-10.0,305.0,295.0,25-Mar-2021 10:49:49 AM
 1098,Kalyan Jewellers,2021-03-26,-5.0,87.0,82.0,25-Mar-2021 10:51:33 AM
+1099,Suryoday Small Finance Bank,2021-03-26,-10.0,305.0,295.0,25-Mar-2021 10:49:49 AM
 1095,Craftsman Automation,2021-03-25,30.0,1490.0,1520.0,25-Mar-2021 10:47:39 AM
 1096,Laxmi Organic,2021-03-25,40.0,130.0,170.0,25-Mar-2021 10:47:53 AM
 1097,Anupam Rasayan,2021-03-24,60.0,555.0,615.0,24-Mar-2021 10:14:31 AM

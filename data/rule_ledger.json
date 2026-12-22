@@ -10553,6 +10553,39 @@
    "retail": 3.12,
    "qib_bar": 7.49,
    "retail_bar": 4.45
+  },
+  {
+   "cg_ipo_id": "3233",
+   "company": "Sagar Defence Engineering IPO O",
+   "opened": "2026-12-22",
+   "recorded_at": "2026-12-22T14:37:19.904211+00:00",
+   "rule_says": "no",
+   "qib": 0.0,
+   "retail": 0.43,
+   "qib_bar": 11.82,
+   "retail_bar": 5.13
+  },
+  {
+   "cg_ipo_id": "2839",
+   "company": "Krishna Buildspace IPO O",
+   "opened": "2026-12-22",
+   "recorded_at": "2026-12-22T14:37:19.905894+00:00",
+   "rule_says": "no",
+   "qib": 0.74,
+   "retail": 0.51,
+   "qib_bar": 11.82,
+   "retail_bar": 5.13
+  },
+  {
+   "cg_ipo_id": "2598",
+   "company": "Supreet Chemicals IPO O",
+   "opened": "2026-12-22",
+   "recorded_at": "2026-12-22T14:37:19.907583+00:00",
+   "rule_says": "no",
+   "qib": 1.42,
+   "retail": 0.51,
+   "qib_bar": 11.82,
+   "retail_bar": 5.13
   }
  ],
  "scoreboard": {

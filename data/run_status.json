@@ -1,5 +1,7 @@
 {
- "run_at": "2026-12-21T20:01:38",
- "finished_at": "2026-12-21T20:07:06",
- "warnings": []
+ "run_at": "2026-12-22T20:01:14",
+ "finished_at": "2026-12-22T20:07:17",
+ "warnings": [
+  "GMP matched none of the 4 IPOs open today (source table changed?)"
+ ]
 }

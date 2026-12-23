@@ -9386,7 +9386,8 @@
    "qib": 299.51,
    "retail": 27.97,
    "qib_bar": 6.25,
-   "retail_bar": 2.97
+   "retail_bar": 2.97,
+   "ret_6m_from_listing": -10.3
   },
   {
    "cg_ipo_id": "2654",
@@ -10591,7 +10592,7 @@
  "scoreboard": {
   "ret_6m_from_listing": {
    "n_rule": 87,
-   "n_rest": 552,
+   "n_rest": 553,
    "rule_median": 9.8,
    "rest_median": -4.7,
    "edge_pp": 14.5,

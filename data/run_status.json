@@ -1,7 +1,8 @@
 {
- "run_at": "2026-12-22T20:01:14",
- "finished_at": "2026-12-22T20:07:17",
+ "run_at": "2026-12-23T20:01:50",
+ "finished_at": "2026-12-23T20:07:14",
  "warnings": [
-  "GMP matched none of the 4 IPOs open today (source table changed?)"
+  "1 IPOs from the last 60 days have no RHP report and none was added",
+  "GMP matched none of the 3 IPOs open today (source table changed?)"
  ]
 }

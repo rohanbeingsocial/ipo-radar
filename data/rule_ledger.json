@@ -10588,6 +10588,39 @@
    "retail": 0.51,
    "qib_bar": 11.82,
    "retail_bar": 5.13
+  },
+  {
+   "cg_ipo_id": "2677",
+   "company": "Oswal Cables Ltd.",
+   "opened": "2026-12-28",
+   "recorded_at": "2026-12-28T14:36:45.658724+00:00",
+   "rule_says": "no",
+   "qib": 0.04,
+   "retail": 0.55,
+   "qib_bar": 10.06,
+   "retail_bar": 4.87
+  },
+  {
+   "cg_ipo_id": "2613",
+   "company": "Shriram Food Industry Ltd.",
+   "opened": "2026-12-28",
+   "recorded_at": "2026-12-28T14:36:45.660335+00:00",
+   "rule_says": "BUY-CANDIDATE",
+   "qib": 15.27,
+   "retail": 0.44,
+   "qib_bar": 10.06,
+   "retail_bar": 4.87
+  },
+  {
+   "cg_ipo_id": "2575",
+   "company": "Transline Technologies Ltd.",
+   "opened": "2026-12-28",
+   "recorded_at": "2026-12-28T14:36:45.661863+00:00",
+   "rule_says": "no",
+   "qib": 0.66,
+   "retail": 0.6,
+   "qib_bar": 10.06,
+   "retail_bar": 4.87
   }
  ],
  "scoreboard": {

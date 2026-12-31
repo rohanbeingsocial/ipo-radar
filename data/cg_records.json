@@ -59152,8 +59152,22 @@ null
 "kpi_roe": "21.91%",
 "kpi_ronw": "21.91%",
 "latest_fy_dt": "March 31, 2026",
-"listing_day_closing_price": "$NaN",
-"market_cap": "₹1,400.97 Cr",
+"listing_day": {
+"BSE": {
+"close": 143.25,
+"high": 162.0,
+"low": 141.0,
+"open": 155.0
+},
+"NSE": {
+"close": 143.38,
+"high": 162.0,
+"low": 141.03,
+"open": 153.0
+}
+},
+"listing_day_closing_price": 143.25,
+"market_cap": "₹1,413.30 Cr",
 "market_cap_pre": "1000.97",
 "market_lot_size": 105,
 "nav": "46.31",
@@ -65394,7 +65408,7 @@ null
 "il_ipo_listing_date": "December 30, 2026",
 "il_isin": "INE1L6W01015",
 "il_nse_script_symbol": "KBUILD",
-"ipo_industry": "78",
+"ipo_industry": "152",
 "issue_category": "Mainline",
 "issue_close_date": "December 24, 2026",
 "issue_open_date": "December 22, 2026",
@@ -65416,8 +65430,22 @@ null
 "kpi_roe": "39.28%",
 "kpi_ronw": "30.73%",
 "latest_fy_dt": "March 31, 2026",
-"listing_day_closing_price": "$NaN",
-"market_cap": "₹536.53 Cr",
+"listing_day": {
+"BSE": {
+"close": 133.05,
+"high": 141.0,
+"low": 133.0,
+"open": 140.0
+},
+"NSE": {
+"close": 132.21,
+"high": 138.99,
+"low": 132.05,
+"open": 138.99
+}
+},
+"listing_day_closing_price": 133.05,
+"market_cap": "₹524.89 Cr",
 "market_cap_pre": "414.13",
 "market_lot_size": 110,
 "nav": "27.65",
@@ -79563,8 +79591,22 @@ null,
 "kpi_roe": "24.44%",
 "kpi_ronw": "19.47%",
 "latest_fy_dt": "March 31, 2026",
-"listing_day_closing_price": "$NaN",
-"market_cap": "₹21,630.59 Cr",
+"listing_day": {
+"BSE": {
+"close": 97.11,
+"high": 105.0,
+"low": 94.79,
+"open": 104.9
+},
+"NSE": {
+"close": 97.11,
+"high": 105.09,
+"low": 94.75,
+"open": 105.0
+}
+},
+"listing_day_closing_price": 97.11,
+"market_cap": "₹21,434.15 Cr",
 "market_cap_pre": "20430.37",
 "market_lot_size": 153,
 "nav": "3.14",
